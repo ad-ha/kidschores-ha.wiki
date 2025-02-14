@@ -1,4 +1,3 @@
-# **Challenges & Achievements: Overview & Functionality**  
 
 The **Challenges & Achievements** in the system enhances motivation by rewarding consistency and long-term effort in addition to the standard points awarded for individual chores. While chore completions provide immediate feedback, achievements and challenges offer **larger, structured goals** to keep kids engaged over time.
 
