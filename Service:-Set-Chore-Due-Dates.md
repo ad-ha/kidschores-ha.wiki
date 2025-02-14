@@ -1,5 +1,3 @@
-# 🔄 **Service: Set Chore Due Dates**  
-
 A new service has been implemented that allows **setting the due date of a chore** dynamically. This provides flexibility for assigning tasks as needed, rather than relying solely on recurring schedules.
 
 ---
