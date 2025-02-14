@@ -1,5 +1,18 @@
 # Chore Status and Recurrence Handling
 
+## **Overview**
+Managing household chores effectively requires a **clear system for tracking status, due dates, and recurrence**. This guide outlines how chores progress through different states, how they reset, and how recurrence impacts chore availability.
+
+### **Key Concepts:**
+✅ **Chore Status Tracking** – Ensuring tasks move from pending to completion and approval.  
+✅ **Due Date Handling** – Understanding how chores become overdue and reset.  
+✅ **Recurrence Rules** – How daily, weekly, or monthly chores reset and maintain their schedules.  
+✅ **Multiple Claims** – Managing chores that can be completed multiple times per day.  
+
+This guide covers three main use cases:  
+1. **Chores without due dates or recurrence** – Simple ad-hoc tasks.  
+2. **Chores with due dates but no recurrence** – Single tasks that can become overdue.  
+3. **Chores with both due dates and recurrence** – Scheduled chores that can become overdue and reset at specific intervals.  
 
 ## Use Case 1: Chore with No Due Date and No Recurrence  
 A non-recurring chore with **no due date** remains in a pending state until completed and approved. After approval, it resets to **pending at midnight**.
