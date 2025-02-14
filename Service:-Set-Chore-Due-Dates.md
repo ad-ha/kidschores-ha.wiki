@@ -48,6 +48,28 @@ A new service has been implemented that allows **setting the due date of a chore
 
 ---
 
+### ⚡ Action Name:  
+`KidsChores: Set/Reset Chore Due Date`
+
+### 🛠️ Usage Example:
+```yaml
+action: kidschores.set_chore_due_date
+data:
+  chore_name: Wash Dishes
+  due_date: 2025-03-01T23:59:00.000Z
+```
+➡ **Leave `due_date` empty to clear the due date.**  
+
+---
+
+### 📌 Parameters
+| 🔹 Parameter | 🔍 Description | 📖 Example |
+|-------------|--------------|-----------|
+| `chore_name` | The name of the chore to update. | `Wash Dishes` |
+| `due_date` | The new due date for the chore. Use the date/time selector to choose a valid date and time (in your local timezone). Leave empty to clear the due date. | `2025-03-01T23:59:00Z` |
+
+---
+
 ### **🚀 Summary: Why This Service is Useful**  
 
 ✔ **Allows assigning chores dynamically without requiring a schedule.**  
