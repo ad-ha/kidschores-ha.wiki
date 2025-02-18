@@ -133,10 +133,12 @@ action:
               entity_id: "{{ approval_button }}"
 mode: single
 ```
-#### **Step 3: Replace Kidname**  
+#### **Step 3: Replace Kidname and update entities in the state trigger**  
 - **Find and replace all instances** of `"Kidname"` with your child's name, ensuring the case matches:  
   - `Kidname` → (e.g., `"Kaden"`)  
   - `kidname` → (e.g., `"kaden"`)  
+
+- **For the designated chore automation, you will need to select the appropriate sensors to add in as entities to the trigger.  Ensure you chose the **status* sensor for each chore.
 
 ---
 
