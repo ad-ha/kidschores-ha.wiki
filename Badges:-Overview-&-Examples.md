@@ -31,7 +31,10 @@ Currently, badges are awarded based on:
 
 ---
 
-### 🏅 **Popular Badge Series Examples for KidsChores System**  
+### 💡 **Summary:**  
+Badges offer a rewarding experience, encourage consistency, and allow flexibility for future enhancements. Understanding how they work can help you design the best chore and reward system for your family.  
+
+# 🏅 **Popular Badge Series Examples for KidsChores System**  
 
 Since badges in the KidsChores System are earned from either **points earned** or **number of chores completed**, here are three themed series that progressively reward kids for their hard work:  
 
@@ -75,8 +78,3 @@ Collect stars as symbols of achievement for hitting point or chore milestones:
 ✅ Easy to add on to future badge collections  
 
 ---
-
----
-
-### 💡 **Summary:**  
-Badges offer a rewarding experience, encourage consistency, and allow flexibility for future enhancements. Understanding how they work can help you design the best chore and reward system for your family.  
