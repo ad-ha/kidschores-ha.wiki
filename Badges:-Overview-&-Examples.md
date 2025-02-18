@@ -1,11 +1,11 @@
-# 🏅 **How Badges Work in the KidsChores System**  
+# 🏅 **Badges: Overview & Examples**  
 
 Badges are an exciting reward system in the **KidsChores Integration**, earned when kids reach specific milestones. They help encourage consistency and celebrate accomplishments.
 
 ---
 
 ### 📈 **How Badges Are Earned:**  
-Currently, badges are awarded based on:  
+Badges are awarded based on:  
 - 🟢 **Points Earned:** Example: *Earn 100 points*  
 - 🟡 **Number of Chores Completed:** Example: *Complete 100 chores*  
 
@@ -13,7 +13,7 @@ Currently, badges are awarded based on:
 
 ### 🔑 **Badge Effects:**  
 - **Points Multiplier:** Adds a points bonus to future chores (e.g., *1.5x points on completed chores*).  
-- **Earned By:** Displays which kids have unlocked the badge and the system keeps track of all badges earned  
+- **Tracks** which kids have unlocked the badge and the history of all badges earned  
 
 ---
 
@@ -33,6 +33,8 @@ Currently, badges are awarded based on:
 
 ### 💡 **Summary:**  
 Badges offer a rewarding experience, encourage consistency, and allow flexibility for future enhancements. Understanding how they work can help you design the best chore and reward system for your family.  
+
+---
 
 # 🏅 **Popular Badge Series Examples for KidsChores System**  
 
