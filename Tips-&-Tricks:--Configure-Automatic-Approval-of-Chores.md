@@ -6,9 +6,24 @@ Auto-approving chores can simplify your chore management system by **reducing th
 
 ---
 
-### 📌 **1. Auto Approve All Chores for Kidname**  
+### 📌 **1. Approve All Open Chore Claims For All Kids at 11:45 PM**  
 **Purpose:**  
-This automation automatically approves **any chore** for the selected kid when it reaches the **`claimed`** state. It dynamically detects all chore status sensors for the kid without needing to list them individually.
+This automation ensures that any **claimed** chore that has not yet been approved by a parent is **automatically approved at 11:45 PM**.  
+- This prevents a child from losing their claim when chores reset at midnight.  
+- Parents still have the entire day to review and approve or deny claims manually.  
+
+**How It Works:**  
+- ✅ **Trigger:** Runs at **11:45 PM** every day.  
+- ✅ **Action:** Finds all chore sensors that are **still in "claimed" status** and **presses the matching approval button**.  
+
+**Example Use Case:**  
+- If a child claims a chore in the morning and a parent **forgets to approve it**, this automation **ensures it is approved before the midnight reset**.  
+
+---
+
+### 📌 **2. Auto Approve All Chores for Kidname**  
+**Purpose:**  
+This automation automatically approves **any chore** for the selected kid a few seconds after it is **`claimed`.** It dynamically detects all chore status sensors for the kid without needing to list them individually.
 
 **How It Works:**  
 - ✅ **Trigger:** Runs when **any chore sensor** (`sensor.kc_kidname_chore_status_*`) changes to `"claimed"` for at least 10 seconds.  
@@ -20,9 +35,9 @@ This automation automatically approves **any chore** for the selected kid when i
 
 ---
 
-### 📌 **2. Auto Approve Designated Chores for Kidname**  
+### 📌 **3. Auto Approve Designated Chores for Kidname**  
 **Purpose:**  
-This automation automatically approves **only specific chores** for the kid. Unlike the first automation, this one targets a **specific list of chores**.
+This automation automatically approves **only specific chores** for the kid within a few seconds of the claim. Unlike the previous automation, this one targets a **specific list of chores**.
 
 **How It Works:**  
 - ✅ **Trigger:** Runs when **specific chore sensors** (`sensor.kc_kidname_chore_status_*`) reach the `"claimed"` state for at least 10 seconds.  
@@ -65,6 +80,42 @@ This setup offers maximum **flexibility**—whether you want to **auto-approve e
 2. Click **Create Automation → Edit in YAML**  
 
 #### **Step 2: Paste the Automation Code**
+
+- **For "All Open Claims" Automation at 11:45PM**  
+```yaml
+alias: Approve all open claims at 11:45PM
+description: >-
+  Automatically presses the correct approval button for claimed chores that were
+  not acted
+triggers:
+  - trigger: time
+    at: "23:45:00"
+conditions: []
+actions:
+  - variables:
+      approval_button: |-
+        {% set sensors = expand(states.sensor) 
+                        | selectattr('entity_id', 'match', '^sensor\.kc_[a-zA-Z0-9_]+_chore_status_.*') 
+                        | selectattr('state', 'equalto', 'claimed') 
+                        | map(attribute='entity_id') 
+                        | list %}
+
+        {% if sensors | count > 0 %}
+          {{ sensors | map('regex_replace', '^sensor\.kc_([a-zA-Z0-9_]+)_chore_status_', 'button.kc_\\1_chore_approval_') | list }}
+        {% else %}
+          none
+        {% endif %}
+  - choose:
+      - conditions:
+          - condition: template
+            value_template: "{{ approval_button != 'none' }}"
+        sequence:
+          - target:
+              entity_id: "{{ approval_button }}"
+            action: button.press
+mode: single
+```
+
 - **For “All Chores” Automation:**  
 ```yaml
 alias: Auto approve all chores for Kidname
@@ -78,7 +129,7 @@ trigger:
          | list 
          | count > 0 }}
     for:
-      seconds: 10
+      seconds: 5
 action:
   - variables:
       approval_button: >-
@@ -88,7 +139,7 @@ action:
                         | map(attribute='entity_id') 
                         | first %}
         {% if sensor %}
-          {{ sensor | regex_replace('^sensor\\.kc_kidname_chore_status_', 'button.kc_kidname_chore_approval_') }}
+          {{ sensor | regex_replace('^sensor\\.kc_([a-zA-Z0-9_]+)_chore_status_', 'button.kc_\\1_chore_approval_') }}
         {% else %}
           none
         {% endif %}
@@ -102,6 +153,7 @@ action:
               entity_id: "{{ approval_button }}"
 mode: single
 ```
+
 - **For “Designated Chores” Automation:**  
 ```yaml
 alias: Auto approve designated chores for Kidname
