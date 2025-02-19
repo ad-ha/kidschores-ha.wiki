@@ -15,7 +15,7 @@ The **Shared Chore** functionality allows chores to be assigned to multiple kids
 ## **🚀 Use Cases for Shared Chores**
 
 1. **Standard Shared Chores (Independent Completion)**
-   - Example: *"Make Your Bed"* → Both kids need to complete it individually.
+   - Example: *"Clean up the basement"* → Both kids need to complete it individually.
    - The **global sensor updates** to reflect overall completion but does not impact individual approvals.
 
 ---
