@@ -17,4 +17,23 @@ Despite the extensive capabilities of the system, there is **no plan to change t
 
 ---
 
+## **❓ What is the easiest way to reset or start over?**  
+If you're looking for a fresh start, there are two options:
+
+### 🔹 **Option 1: Use the Reset All Data Service**  
+- KidsChores provides a built-in service to **Reset all KidsChores data** while keeping all kids, chores, and rewards configured.  
+- This method **removes all status information, statistics, and history** but **does not delete** your chore or reward setup.  
+- ⚠️ **Important Note:** This action **cannot be undone**, so use it with caution.  
+- https://github.com/ad-ha/kidschores-ha/wiki/Service:-Reset-All-Data
+
+### 🔹 **Option 2: Remove and Reinstall the Integration**  
+If you want a **completely fresh start**, including removing all chore and reward configurations:  
+1. **Go to Setting\Devices & Services\KidsChores and and remove the KidsChores Integration entry** from Home Assistant.  
+2. **Restart Home Assistant** to ensure all stored data is cleared.  
+3. **Reinstall the integration** and set up KidsChores from scratch.  
+
+This method **removes everything**, allowing you to start over with a clean slate. 🚀
+
+---
+
 More questions? Stay tuned—this page will be expanded with additional FAQs! 🚀  
