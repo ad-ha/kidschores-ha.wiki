@@ -21,13 +21,23 @@ To ensure consistency and clarity, sensors follow this format:
 
 ## **📝 How Tracking Works**  
 
-### **1️⃣ Kid-Specific Sensors (`sensor.kc_{kid_name}_achievement_status_{achievement_name}`)**
+### ** Kid-Specific Sensors (`sensor.kc_{kid_name}_achievement_status_{achievement_name}`)**
 - **State:** Tracks either a **percentage of completion** or the **number of completed chores**, depending on the achievement type.  
 - **Raw Progress Attribute:** Counts the exact number of chores **claimed or approved** toward the goal.  
 
-### **2️⃣ Overall Challenge Sensors (`sensor.kc_challenge_status_{challenge_name}`)**
+### ** Overall Challenge Sensors (`sensor.kc_challenge_status_{challenge_name}`)**
 - **State:** Tracks progress toward the **overall goal** when multiple kids are involved.  
 - **Example:** If a challenge requires **50 chores per child in 30 days**, the sensor will track the total **number of chores completed and the percentage of progress** toward that goal.
+
+### ** When does tracking start?**  
+- **Tracking starts from the moment they are created**—past chore completions **do not count** toward the total.  
+- If an achievement is set for **100 chore completions**, and the chore was done **60 times before the achievement existed**, the child **must complete it 100 more times** from that point forward.  
+
+### ** How Are Chores Counted?**  
+- If the **Achievement or Challenge is tied to a specific chore**, only that chore’s approvals contribute to progress.  
+- If **not tied to a specific chore**, the system counts approvals across all chores.  
+- If **multiple chore approvals per day are allowed**, each approval increases the counter.  
+- If **multiple completions are not allowed**, the counter **only increases once per day per chore** when the approval is completed.  
 
 ---
 
