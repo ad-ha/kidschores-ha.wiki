@@ -115,7 +115,7 @@ This file contains all stored information, including **chore statuses, assignmen
 
 ---
 
-## **5️⃣ Check for Common Causes of Errors**  
+## **6️⃣ Check for Common Causes of Errors**  
 
 | **Issue** | **Potential Causes & Fixes** |
 |-----------|------------------------------|
@@ -126,7 +126,7 @@ This file contains all stored information, including **chore statuses, assignmen
 
 ---
 
-## **6️⃣ Gather Details & Report the Issue**  
+## **7️⃣ Gather Details & Report the Issue**  
 
 If you've gone through the troubleshooting steps and still have an issue, **include as much detail as possible when reporting**:  
 
