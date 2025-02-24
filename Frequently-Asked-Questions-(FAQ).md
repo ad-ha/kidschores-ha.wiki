@@ -36,4 +36,14 @@ This method **removes everything**, allowing you to start over with a clean slat
 
 ---
 
+## **❓ How Do I Properly Troubleshoot Issues in KidsChores?**  
+When something isn’t working as expected, **effective troubleshooting** helps identify the cause **faster** and makes it **easier for the community** to provide assistance.  
+
+To get the best help possible, follow the **KidsChores Troubleshooting Guide**, which walks through **log analysis, checking Developer Tools, and testing directly in Home Assistant** to determine if the issue is related to the integration or the dashboard.  
+
+🔹 **Full Troubleshooting Guide:**  
+[KidsChores Troubleshooting Guide](https://github.com/ad-ha/kidschores-ha/wiki/Troubleshooting:-KidsChores-Troubleshooting-Guide)  
+
+---
+
 More questions? Stay tuned—this page will be expanded with additional FAQs! 🚀  
