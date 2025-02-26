@@ -107,17 +107,6 @@ Here are some example achievement goals:
 
 ---
 
-### 💪 **3. Variety and Participation Achievements**  
-- 🎨 **Chore Explorer:** Complete **10 different types of chores**  
-- 💡 **Skill Builder:** Complete chores from **5 different categories** (*e.g., cleaning, organizing, feeding pets*)  
-- 🛡️ **Helper Hero:** Help a sibling or friend complete a shared chore **5 times**  
-
-**Why It’s Great:**  
-✅ Promotes variety and learning new skills  
-✅ Rewards teamwork and cooperation  
-
----
-
 # 💪 **Examples of Challenge Goals in a Chore System**  
 
 **Challenges** are time-bound goals designed to motivate kids to complete tasks within a set period. Unlike personal achievements, challenges are typically short-term and push kids to reach goals quickly.  
