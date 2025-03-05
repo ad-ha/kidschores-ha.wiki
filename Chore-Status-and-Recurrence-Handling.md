@@ -96,3 +96,58 @@ Some chores allow **multiple claims per day**, meaning a user can **claim and co
 
 ✅ **Midnight Reset Behavior:**  
 - **All chores, regardless of multiple claims setting, reset at midnight** to pending with the next scheduled due date (if applicable).  
+
+---
+
+## 🌍 **Global Chore State Handling**  
+Each chore has an individual **state per kid**, but there is also a **global state** that applies when a chore is assigned to multiple kids. The **global state** helps track progress and ensures proper handling of **independent** and **shared** chores.
+
+There are **three key scenarios** for how the **global state** is determined:
+
+---
+
+### **Scenario 1: Single Kid, Single Chore**  
+For chores assigned to only one kid, the **global state always matches** the kid’s individual chore state.
+
+| **Chore State**  | **Global State (`global_state`)** |
+|------------------|----------------------------------|
+| pending         | pending                          |
+| claimed         | claimed                          |
+| approved        | approved                         |
+| overdue         | overdue                          |
+
+---
+
+### **Scenario 2: Multiple Kids – Independent Completion**  
+When a chore is assigned to multiple kids but completed **individually**, the **global state** is set to **independent** when kids have different chore states, including if at least one is overdue.
+
+| **Kids' Chore States**                           | **Global State (`global_state`)** |
+|-------------------------------------------------|----------------------------------|
+| All pending                                     | pending                          |
+| All claimed                                     | claimed                          |
+| All approved                                    | approved                         |
+| All overdue                                     | overdue                          |
+| Mixed states (including at least one overdue)  | independent                      |
+
+---
+
+### **Scenario 3: Shared Chore – Completion Required for All Assigned Kids**  
+For **shared chores**, all assigned kids must complete the task before it is fully approved. To reflect **partial progress**, two additional states are introduced:  
+- **claimed-in-part** → At least one kid has claimed it, but others have not.  
+- **approved-in-part** → At least one kid has received approval, but others have not.  
+
+| **Kids' Chore States**                           | **Global State (`global_state`)** |
+|-------------------------------------------------|----------------------------------|
+| All pending                                     | pending                          |
+| At least one claimed, others pending           | claimed-in-part                  |
+| All claimed                                     | claimed                          |
+| At least one approved, others claimed/pending  | approved-in-part                 |
+| All approved                                    | approved                         |
+| At least one overdue                            | overdue                          |
+
+---
+
+### **Summary**  
+- **Single-kid chores** → Global state **always matches** individual state.  
+- **Independent chores** → Global state is **"independent"** if kids are at different states.  
+- **Shared chores** → Shows status of **"in-part"** when kids are at different states, except for overdue where one kid overdue makes the full chore overdue. 
