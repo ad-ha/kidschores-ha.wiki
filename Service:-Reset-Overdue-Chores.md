@@ -32,4 +32,4 @@ data:
 | `chore_name` | The name of the chore to reset (optional if `chore_id` is provided). | `Wash Dishes` |
 | `kid_name` | The kid receiving the penalty (optional). | `Alice` |
 
-
+#### Note - Reset overdue chores only works on recurring chores
