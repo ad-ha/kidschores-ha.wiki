@@ -35,5 +35,5 @@ While there is currently no Shared Chore Single Completion functionality, you ca
 
 ## **📌 Summary**
 ✔ **Shared chores require independent completion by each assigned child.**  
-✔ **Global sensor tracks partial and full completion status.**  
+✔ **The Global State attribute tracks the overall progress of all kids toward the completion.**  Additional information about the global states can be found here: https://github.com/ad-ha/kidschores-ha/wiki/Chore-Status-and-Recurrence-Handling  
 ✔ **Unfinished chores go overdue unless completed by all assigned children.**  
