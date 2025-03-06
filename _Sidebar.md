@@ -31,4 +31,4 @@
 - [Set Chore Due Dates](Service%3A-Set-Chore-Due-Dates)  
 
 **🚨 Troubleshooting**  
-- [Troubleshooting KidsChores](Troubleshooting%3A-KidsChores-Troubleshooting)  
+- [Troubleshooting KidsChores](Troubleshooting%3A-KidsChores-Troubleshooting-Guide)  
