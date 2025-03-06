@@ -1,5 +1,9 @@
 ## Installation & Setup
 
+**Important Notes:**  
+- Please report any issues via [GitHub Issues](https://github.com/ad-ha/kidschores-ha/issues).  
+- **Setup:** The integration must be configured through the Home Assistant wizard. Follow the installation steps carefully.
+
 ### - **HACS (Home Assistant Community Store)**
 
 1. **Ensure HACS is installed.** If you haven't yet installed HACS, follow the [HACS installation guide](https://hacs.xyz/docs/installation/manual).
