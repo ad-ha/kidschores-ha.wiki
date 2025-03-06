@@ -9,7 +9,7 @@ Bonuses can be used to **reinforce good behavior** or **reward extra effort**.
 - ✅ **Adds extra points/coins** to a kid’s balance.  
 - 📊 **Tracks how many times each bonus has been applied.**  
 
-📌 **Example Bonuses (as seen in the Showcase):**  
+📌 **Example Bonuses:**  
 - **Extra Effort** → Applied **1 time** (+10 Coins).   
 
 ---
@@ -20,8 +20,8 @@ Penalties serve as a way to **enforce responsibility** when rules aren’t follo
 - 📊 **Tracks how many times each penalty has been applied.**  
 
 📌 **Example:**  
-- **Penalties Applied** → **None (for now!)**  
+- **Fighting** → **Applied **1 time** (-5 Coins)  
 
 ---
 
-By integrating the use bonuses and penalties, parents and kids can **easily track their progress** and **stay motivated**. 🚀😊  
+By integrating the use of bonuses and penalties, parents and kids can **easily track their progress** and **stay motivated**. 🚀😊  
