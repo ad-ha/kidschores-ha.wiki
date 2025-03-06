@@ -1,7 +1,7 @@
 # 📖 KidsChores Wiki  
 
 **🏡 Getting Started**  
-- [Home]()  
+- [Home](Home)  
 - [Installation & Setup](Installation-&-Setup)  
 - [FAQ](Frequently-Asked-Questions-(FAQ))  
 
