@@ -6,7 +6,7 @@
 - [FAQ](Frequently-Asked-Questions-(FAQ))  
 
 **🔐 Access Control**  
-- [Access Control Overview](Access-Control-Overview-&-Best-Practices)  
+- [Access Control Overview](Access-Control:-Overview-&-Best-Practices)  
 
 **🧹 Chores & Rewards**  
 - [Chore Status & Recurrence](Chore-Status-and-Recurrence-Handling)  
