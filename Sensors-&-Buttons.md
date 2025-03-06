@@ -35,8 +35,8 @@
 - **Reward Actions:**  
   Redeem rewards, with subsequent parental approval steps built in.
   
-- **Penalty & Points Adjustments:**  
-  Apply penalties or adjust points (e.g., +1, -1, +10, -10) using dedicated buttons.
+- **Bonus, Penalty, & Points Adjustments:**  
+  Apply bonuses, penalties, or adjust points (e.g., +1, -1, +10, -10) using dedicated buttons.
   
 - **Workflow Buttons:**  
   Utilize contextual, actionable notifications to streamline approvals.
