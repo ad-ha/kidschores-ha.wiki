@@ -99,7 +99,7 @@ Some chores allow **multiple claims per day**, meaning a user can **claim and co
 
 ---
 
-## 🌍 **Global Chore State Handling**  
+## 🌍 **Chore Global State Handling**  
 Each chore has an individual **state per kid**, but there is also a **global state** that applies when a chore is assigned to multiple kids. The **global state** helps track progress and ensures proper handling of **independent** and **shared** chores.
 
 There are **three key scenarios** for how the **global state** is determined:
