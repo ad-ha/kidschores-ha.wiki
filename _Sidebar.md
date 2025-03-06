@@ -18,7 +18,7 @@
 
 **💡 Tips & Tricks**  
 - [Dashboard Auto Populating UI](Dashboard%3A-Auto-Populating-UI)  
-- [Configure Automatic Approval of Chores](Tips-&-Tricks:--Configure-Automatic-Approval-of-Chores)  
+- [Configure Automatic Approval of Chores](Tips-&-Tricks%3A--Configure-Automatic-Approval-of-Chores)  
 - [Apply a Penalty for Overdue Chore](Tips-&-Tricks%3A-Apply-a-Penalty-for-Overdue-Chore)  
 - [Critical Chore Overdue Alerts](Tips-&-Tricks%3A-Critical-Chore-Overdue-Alerts)  
 - [Dashboard Card to Show Pending Approvals](Tips-&-Tricks%3A-Dashboard-Card-to-Show-Pending-Approvals)  
