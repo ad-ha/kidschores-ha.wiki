@@ -6,4 +6,4 @@ The **KidsChores Dashboard** is a **front-end UI** built on top of the **KidsCho
 
 
 ## 📌 Full Project and Installation Instructions:  
-👉 [**KidsChores HA Dashboard Project**](https://github.com/ccpk1/kidschores-ha-dashboard/blob/87001f1fc207c1ddc092573d0ea1a5eadf925816/README.md)  
+👉 [**KidsChores HA Dashboard Project**](https://github.com/ccpk1/kidschores-ha-dashboard/README.md)  
