@@ -4,6 +4,21 @@ This page will be regularly updated with common questions and answers about the 
 
 ---
 
+## **❓ How does access control work in KidsChores?**  
+KidsChores includes **built-in access controls** to ensure only authorized users can **claim chores, request rewards, or approve actions**. Permissions are based on **Home Assistant user roles and integration settings**.  
+
+### 🔹 **Who Can Do What?**  
+- ✅ **Kids** can claim chores and request rewards if their HA user is linked in the integration.  
+- ✅ **Parents/Admins** can claim, approve, and manage chores & rewards.  
+- ❌ **Users not linked to a kid** cannot interact with the system.  
+
+### 🔹 **Can a kid approve their own chores?**  
+No. Kids cannot approve their own or their siblings' chores if they are logged in with their own HA account. Only **parents and HA admins** have approval rights.  
+
+📖 **[Learn More: Access Control Overview & Best Practices →](https://github.com/ad-ha/kidschores-ha/wiki/Access-Control:-Overview-&-Best-Practices)**
+
+---
+
 ## **❓ Is this only for Kids Chores?**  
 **No!** While the system was designed with kids in mind, there is nothing preventing you from using this functionality to assign chores to **anyone**. Just set them up in the **Manage Kids** section.  
 
