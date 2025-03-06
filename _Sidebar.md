@@ -10,7 +10,7 @@
 
 **🧹 Chores & Rewards**  
 - [Chore Status & Recurrence](Chore-Status-and-Recurrence-Handling)  
-- [Shared Chores](Shared-Chore-Functionality)  
+- [Shared Chore Functionality](Shared-Chore-Functionality)  
 - [Badges](Badges-Overview-Examples)  
 - [Bonuses & Penalties](Bonuses-Penalties-Overview-Examples)  
 - [Challenges & Achievements](Challenges-Achievements-Overview-Functionality)  
