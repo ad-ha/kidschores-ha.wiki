@@ -1,6 +1,6 @@
 # ![KidsChoresLogo40x40](https://github.com/user-attachments/assets/5cc9aff7-1f1f-4e66-8567-668888647040) Welcome to the KidsChores Integration Wiki  
 
-This Wiki is your **go-to resource** for **setup, customization, best practices, and troubleshooting** for the KidsChores system in Home Assistant.  
+KidsChores is the most feature-rich and customizable chore management system for Home Assistant—designed to make chore tracking fun, automated, and effortless. Whether you want to assign tasks, track progress, reward achievements, or automate approvals, this Wiki provides everything you need to get the most out of KidsChores.KidsChores is the most feature-rich and customizable chore management system for Home Assistant—designed to make chore tracking fun, automated, and effortless. Whether you want to assign tasks, track progress, reward achievements, or automate approvals, this Wiki provides everything you need to get the most out of KidsChores. 
 
 ### 🔹 **What You’ll Find Here:**  
 - 📖 **Installation & Setup** – Get started quickly with step-by-step guides.  
