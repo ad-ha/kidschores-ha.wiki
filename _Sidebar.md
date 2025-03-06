@@ -5,10 +5,8 @@
 - [Installation & Setup](Installation-&-Setup)  
 - [FAQ](Frequently-Asked-Questions-(FAQ))  
 
-**🔐 Access Control**  
-- [Access Control Overview & Best Practices](Access-Control%3A-Overview-&-Best-Practices)  
-
-**🧹 System Overviews & Examples**  
+**🧹 System Overviews & Examples** 
+- [Access Control Overview & Best Practices](Access-Control%3A-Overview-&-Best-Practices) 
 - [Chore Status & Recurrence](Chore-Status-and-Recurrence-Handling)  
 - [Shared Chores](Shared-Chore-Functionality)  
 - [Badges](Badges%3A-Overview-&-Examples)  
