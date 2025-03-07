@@ -67,7 +67,7 @@ This use case applies to **all recurring chores**, whether **daily, weekly, or m
 | ⏳ Due date missed               | pending      | System              | Due date passes           | overdue         | Needs completion |
 | ✅ Completed after due date      | overdue      | User                | Marks chore as completed  | claimed         | Approval needed |
 | 👍 Approved on/before due date   | claimed      | User                | Approval is given         | approved        | Remains approved until midnight |
-| 👍 Approved after due date       | overdue      | User                | Approval is given         | claimed         | Remains claimed until midnight |
+| 👍 Approved after due date       | overdue      | User                | Approval is given         | approved         | Remains approved until midnight |
 | 🌙 Midnight passes               | approved/claimed | System | Resets status, sets new due date for next recurrence | pending, due_date = next recurrence | Chore is ready for the next scheduled recurrence |
 
 ### 📌 **Key Points**
@@ -77,7 +77,7 @@ This use case applies to **all recurring chores**, whether **daily, weekly, or m
 🔹 **Workaround:** Parents can manually grant points if they missed an approval before midnight.  
 
 ✅ **Late Approvals Do Not Immediately Reset the Chore**  
-- If a **chore is approved after its due date**, it **remains in the claimed state until midnight**, instead of resetting immediately.  
+- If a **chore is approved after its due date**, it **remains in the approved state until midnight**, instead of resetting immediately.  
 - 🔹 **Daily recurring chores must be completed before midnight, or they cannot be claimed again the next day.**  
 - 🔹 **Options:** Parents can either manually grant points or use the **Overdue Chore Reset Service** to reset the chore manually.  
 
