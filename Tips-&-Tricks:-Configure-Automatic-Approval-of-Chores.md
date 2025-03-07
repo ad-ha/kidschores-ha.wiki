@@ -81,7 +81,7 @@ This setup offers maximum **flexibility**—whether you want to **auto-approve e
 
 #### **Step 2: Paste the Automation Code**
 
-- **For "All Open Claims" Automation at 11:45PM**  
+- **For "Approve All Open Chore Claims For All Kids" Automation at 11:45PM**  
 ```yaml
 alias: Approve all open claims at 11:45PM
 description: >-
@@ -116,7 +116,7 @@ actions:
 mode: single
 ```
 
-- **For “All Chores” Automation:**  
+- **For “Auto Approve All Chores for Kidname” Automation:**  
 ```yaml
 alias: Auto approve all chores for Kidname
 description: Automatically presses the correct approval button for claimed chores.
@@ -154,7 +154,7 @@ action:
 mode: single
 ```
 
-- **For “Designated Chores” Automation:**  
+- **For “Approve Designated Chores for Kidname” Automation:**  
 ```yaml
 alias: Auto approve designated chores for Kidname
 description: Automatically presses the correct approval button for claimed designated chores.
