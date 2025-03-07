@@ -34,7 +34,7 @@ A non-recurring chore with **no due date** remains in a pending state until comp
 
 ---
 
-## 📝 **Use Case 2: Chore with No Due Date and Recurrence (Daily, Weekly, or Monthly)**  
+## 📝 **Use Case 2: Chore with No Due Date and Recurrence (Only supports daily recurrence at this time.)**  
 A recurring chore with **no due date** remains in a pending state until completed and approved. It will not become overdue. After approval, it will remain in the approved stated until it resets to **pending at midnight** of the recurrence period.
 
 ### 🔄 **Scenarios and Status Transitions**
