@@ -17,7 +17,7 @@ This guide covers three main use cases:
 ---
 
 ## 📝 **Use Case 1: Chore with No Due Date and No Recurrence**  
-A non-recurring chore with **no due date** remains in a pending state until completed and approved. After approval, it resets to **pending at midnight**.
+A non-recurring chore with **no due date** remains in a pending state until completed and approved. It will not become overdue. After approval, it resets to **pending at midnight**.
 
 ### 🔄 **Scenarios and Status Transitions**
 | 🔹 **Scenario**          | 🔄 **Status Before** | 🏃 **Who Performs Action** | ✅ **Action Taken**         | 🔄 **Status After** | 🎯 **Next Steps** |
@@ -34,7 +34,26 @@ A non-recurring chore with **no due date** remains in a pending state until comp
 
 ---
 
-## 📅 **Use Case 2: Chore with a Due Date and No Recurrence**  
+## 📝 **Use Case 2: Chore with No Due Date and Recurrence (Daily, Weekly, or Monthly)**  
+A recurring chore with **no due date** remains in a pending state until completed and approved. It will not become overdue. After approval, it will remain in the approved stated until it resets to **pending at midnight** of the recurrence period.
+
+### 🔄 **Scenarios and Status Transitions**
+| 🔹 **Scenario**          | 🔄 **Status Before** | 🏃 **Who Performs Action** | ✅ **Action Taken**         | 🔄 **Status After** | 🎯 **Next Steps** |
+|-------------------------|--------------|---------------------|----------------------------|---------------|------------|
+| ✅ Chore completed      | pending      | User                | Marks chore as completed  | claimed       | Approval needed |
+| 👍 Chore approved      | claimed      | User                | Approval is given         | approved      | Remains approved until midnight of recurrence period |
+| 🌙 Midnight of recurrence period passes     | approved     | System              | Resets status             | pending       | Chore remains available for future assignment |
+| ⏳ Chore not completed | pending      | User/System         | No action taken           | Stays pending | Stays in list until completed |
+
+### 📌 **Key Points**
+✅ **This is ideal for chores you'd like the kids to be doing daily or weekly, but also don't want to ever show as overdue**  
+✅ **No due date, so it never becomes overdue.**  
+✅ **Once approved, it remains approved until midnight of the recurrence period**  
+✅ **At midnight of the recurrence period, the system resets it to pending**, making it available for the next cycle. 
+ 
+---
+
+## 📅 **Use Case 3: Chore with a Due Date and No Recurrence**  
 A non-recurring chore **with a due date** can become **overdue** if not completed on time. Once approved, it resets to **pending at midnight**, with the due date cleared.
 
 ### 🔄 **Scenarios and Status Transitions**
@@ -55,7 +74,7 @@ A non-recurring chore **with a due date** can become **overdue** if not complete
 
 ---
 
-## 🔁 **Use Case 3: Chore with a Due Date and Recurrence (Daily, Weekly, or Monthly)**  
+## 🔁 **Use Case 4: Chore with a Due Date and Recurrence (Daily, Weekly, or Monthly)**  
 This use case applies to **all recurring chores**, whether **daily, weekly, or monthly**. The system follows the same behavior across these frequencies, with the due date advancing at **midnight** based on the recurrence schedule.
 
 **Note:** Chores without a due date, but with recurrence, use the date created to determine the ongoing schedule.
