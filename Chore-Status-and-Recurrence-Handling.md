@@ -6,7 +6,8 @@ Managing household chores effectively requires a **clear system for tracking sta
 ### ✨ **Key Concepts:**
 ✅ **Chore Status Tracking** – Ensuring tasks move from pending to completion and approval.  
 📅 **Due Date Handling** – Understanding how chores become overdue and reset.  
-🔄 **Recurrence Rules** – How daily, weekly, or monthly chores reset and maintain their schedules.  
+🔄 **Recurrence Rules** – How daily, weekly, bi-weekly, monthly and custom schedule chores reset and maintain their schedules.
+📆 **Applicable Days** – Restricting chores to specific days of the week and ensuring they are only scheduled on valid days. 
 🔁 **Multiple Claims** – Managing chores that can be completed multiple times per day.  
 
 This guide covers three main use cases:  
@@ -34,8 +35,8 @@ A non-recurring chore with **no due date** remains in a pending state until comp
 
 ---
 
-## 📝 **Use Case 2: Chore with No Due Date and Recurrence (Only supports daily recurrence at this time.)**  
-A recurring chore with **no due date** remains in a pending state until completed and approved. It will not become overdue. After approval, it will remain in the approved stated until it resets to **pending at midnight** of the recurrence period.
+## 📝 **Use Case 2: Chore with No Due Date and Recurrence (Only supports daily and weekly recurrence at this time.)**  
+A recurring chore with **no due date** remains in a pending state until completed and approved. It will not become overdue. After approval, it will remain in the approved stated until it resets to **pending at midnight** of the recurrence period.  For weekly, that is forced to Monday 00:00AM
 
 ### 🔄 **Scenarios and Status Transitions**
 | 🔹 **Scenario**          | 🔄 **Status Before** | 🏃 **Who Performs Action** | ✅ **Action Taken**         | 🔄 **Status After** | 🎯 **Next Steps** |
@@ -99,6 +100,31 @@ This use case applies to **all recurring chores**, whether **daily, weekly, or m
 - If a **chore is approved after its due date**, it **remains in the approved state until midnight**, instead of resetting immediately.  
 - 🔹 **Daily recurring chores must be completed before midnight, or they cannot be claimed again the next day.**  
 - 🔹 **Options:** Parents can either manually grant points or use the **Overdue Chore Reset Service** to reset the chore manually.  
+
+# **Understanding Applicable Days in KidsChores**
+The **Applicable Days** feature in **KidsChores** ensures that chores are only scheduled on specific days of the week, keeping task management predictable and structured.
+
+---
+
+## 📆 **How Applicable Days Affect Scheduling**
+Applicable days ensure that chores **only appear on designated days**. If no applicable days are selected, the chore can be scheduled on **any day**. If a scheduled due date falls on an **invalid day**, the system **automatically moves it forward** to the next allowed day.
+
+### **How It Works**
+- If the **next due date is valid**, it remains unchanged.  
+- If the **next due date falls on an invalid day**, it shifts forward until it lands on an applicable day.  
+- If **no applicable days are set**, the chore follows its normal recurrence pattern without skipping days.  
+
+### **Example 1: Custom Interval with Applicable Days**
+- A chore repeats **every 3 days**, but only on **Mondays and Wednesdays**.
+- If today is **Thursday**, the next occurrence would normally be **Sunday**.
+- **Since Sunday isn’t allowed**, it will move forward to **Monday**.
+
+### **Example 2: Weekly Recurring Chore With Multiple Applicable Days**
+- A chore is **weekly**, allowed on **Monday and Wednesday**.
+- If it starts on **Monday**, the system will always schedule it **on Monday**.
+- If something **reschedules it to Wednesday**, it will stay **on Wednesday** until another event moves it again.
+
+This means a **weekly chore set for Monday and Wednesday will not automatically switch between days**—it will stay on the first applicable day it lands on **until manually rescheduled or skipped**.
 
 ---
 
