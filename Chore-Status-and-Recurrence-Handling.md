@@ -101,9 +101,6 @@ This use case applies to **all recurring chores**, whether **daily, weekly, or m
 - 🔹 **Daily recurring chores must be completed before midnight, or they cannot be claimed again the next day.**  
 - 🔹 **Options:** Parents can either manually grant points or use the **Overdue Chore Reset Service** to reset the chore manually.  
 
-# **Understanding Applicable Days in KidsChores**
-The **Applicable Days** feature in **KidsChores** ensures that chores are only scheduled on specific days of the week, keeping task management predictable and structured.
-
 ---
 
 ## 📆 **How Applicable Days Affect Scheduling**
