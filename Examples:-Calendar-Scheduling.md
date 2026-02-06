@@ -524,7 +524,7 @@ triggers:
 
 ## Related Documentation
 
-- **[Services Reference](Services:-Reference.md)** - `set_chore_due_date` service documentation
-- **[Chore Configuration Guide](Configuration:-Chores.md)** - Recurrence and scheduling settings
-- **[Chore Advanced Features](Configuration:-Chores-Advanced.md)** - Shared chores, completion criteria
+- **[Services Reference](Services:-Reference)** - `set_chore_due_date` service documentation
+- **[Chore Configuration Guide](Configuration:-Chores)** - Recurrence and scheduling settings
+- **[Chore Advanced Features](Configuration:-Chores-Advanced)** - Shared chores, completion criteria
 - **Home Assistant Calendar Integration** - [https://www.home-assistant.io/integrations/calendar/](https://www.home-assistant.io/integrations/calendar/)

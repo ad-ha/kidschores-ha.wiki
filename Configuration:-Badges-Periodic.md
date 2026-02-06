@@ -3,7 +3,7 @@
 **Version**: v0.5.0+
 **Last Updated**: January 2026
 **Tier**: Configuration Guide
-**Related**: [Badge Gamification](Advanced:-Badges-Overview.md) | [Badge Periodic Advanced](Advanced:-Badges-Periodic.md) | [Badge Entities Detail](Technical:-Badge-Entities.md)
+**Related**: [Badge Gamification](Advanced:-Badges-Overview) | [Badge Periodic Advanced](Advanced:-Badges-Periodic) | [Badge Entities Detail](Technical:-Badge-Entities)
 
 ---
 
@@ -659,27 +659,27 @@ Don't configure penalty in both locations.
 
 ### Conceptual
 
-- **[Badge Gamification](Advanced:-Badges-Overview.md)** - Badge system overview (ranks vs missions)
-- **[Getting Started: Badges](Getting-Started:-Your-First-Badges.md)** - Badge creation walkthrough
+- **[Badge Gamification](Advanced:-Badges-Overview)** - Badge system overview (ranks vs missions)
+- **[Getting Started: Badges](Getting-Started:-Your-First-Badges)** - Badge creation walkthrough
 
 ### Configuration
 
-- **[Configuration: Cumulative Badges](Configuration:-Cumulative-Badges.md)** - Rank-based badge configuration
+- **[Configuration: Cumulative Badges](Configuration:-Cumulative-Badges)** - Rank-based badge configuration
 
 ### Advanced
 
-- **[Badge Periodic Advanced](Advanced:-Badges-Periodic.md)** - Advanced mechanics (scope filtering, strict mode, penalty patterns, shared conflicts)
-- **[Badge Cumulative Advanced](Advanced:-Badges-Cumulative.md)** - Multiplier engine (for comparison)
+- **[Badge Periodic Advanced](Advanced:-Badges-Periodic)** - Advanced mechanics (scope filtering, strict mode, penalty patterns, shared conflicts)
+- **[Badge Cumulative Advanced](Advanced:-Badges-Cumulative)** - Multiplier engine (for comparison)
 
 ### Technical
 
-- **[Technical Reference: Badge Entities Detail](Technical:-Badge-Entities.md)** - Sensor entity attributes
-- **[Technical Reference: Configuration Detail](Technical:-Configuration.md)** - Config/options flow architecture
+- **[Technical Reference: Badge Entities Detail](Technical:-Badge-Entities)** - Sensor entity attributes
+- **[Technical Reference: Configuration Detail](Technical:-Configuration)** - Config/options flow architecture
 
 ---
 
 **Next Steps**:
 
-- Create your first periodic badge: [Getting Started: Badges](Getting-Started:-Scenarios.md)
-- Understand advanced tactics: [Badge Periodic Advanced](Advanced:-Badges-Periodic.md)
-- Combine with cumulative ranks: [Badge Gamification](Advanced:-Badges-Overview.md)
+- Create your first periodic badge: [Getting Started: Badges](Getting-Started:-Scenarios)
+- Understand advanced tactics: [Badge Periodic Advanced](Advanced:-Badges-Periodic)
+- Combine with cumulative ranks: [Badge Gamification](Advanced:-Badges-Overview)

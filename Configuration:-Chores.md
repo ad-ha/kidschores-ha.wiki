@@ -1,10 +1,10 @@
 # Chore Configuration Guide
 
-**Prerequisites**: Completed [Quick Start Guide](Getting-Started:-Quick-Start.md)
+**Prerequisites**: Completed [Quick Start Guide](Getting-Started:-Quick-Start)
 **Time to Read**: 15-20 minutes
 
 > [!NOTE]
-> This guide covers the core configuration options you'll use for most chores. For advanced features like per-kid schedules and custom intervals, see [Advanced Features Guide](Configuration:-Chores-Advanced.md).
+> This guide covers the core configuration options you'll use for most chores. For advanced features like per-kid schedules and custom intervals, see [Advanced Features Guide](Configuration:-Chores-Advanced).
 
 ---
 
@@ -1324,10 +1324,10 @@ Points: 15
 
 **Mastered the basics?** Continue learning:
 
-- **[Advanced Features Guide](Configuration:-Chores-Advanced.md)** - Per-kid customization, custom intervals, complex scheduling
-- **[Tips & Tricks](Tips-&-Tricks-Automations-with-KidsChores.md)** - Automations, dashboard examples, advanced use cases
+- **[Advanced Features Guide](Configuration:-Chores-Advanced)** - Per-kid customization, custom intervals, complex scheduling
+- **[Tips & Tricks](Tips-&-Tricks-Automations-with-KidsChores)** - Automations, dashboard examples, advanced use cases
 
-**Questions?** Check the [FAQ](FAQ.md) or join the community discussion.
+**Questions?** Check the [FAQ](FAQ) or join the community discussion.
 
 ---
 

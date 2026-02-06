@@ -22,60 +22,60 @@ This documentation is organized to match how you'll use KidsChores:
 
 **New to KidsChores?** Start here to get up and running quickly.
 
-- [Installation and Setup](Getting-Started:-Installation.md) - HACS or manual installation
-- [Quick Start Guide](Getting-Started:-Quick-Start.md) - Your first kid, chore, and approval workflow
-- [Quick Start Scenarios](Getting-Started:-Scenarios.md) - Creative family setup ideas
+- [Installation and Setup](Getting-Started:-Installation) - HACS or manual installation
+- [Quick Start Guide](Getting-Started:-Quick-Start) - Your first kid, chore, and approval workflow
+- [Quick Start Scenarios](Getting-Started:-Scenarios) - Creative family setup ideas
 - [Dashboard Generation](Getting-Started:-Dashboard-Generation) - Use a pre-built auto-populating dashboard
-- [Backup and Restore Reference](Getting-Started:-Backup-Restore.md) - Protect your data
+- [Backup and Restore Reference](Getting-Started:-Backup-Restore) - Protect your data
 
 ### ⚙️ Configuration
 
 **Core entity setup**: Kids, parents, chores, rewards, points, and badges.
 
-- [Kids and Parents](Configuration:-Kids-Parents.md) - Create profiles and assign parents
-- [Chores](Configuration:-Chores.md) - Configure chores with scheduling and approval
-- [Chores - Advanced Features](Configuration:-Chores-Advanced.md) - Per-kid customization and complex scheduling
-- [Rewards](Configuration:-Rewards.md) - Set up rewards kids can claim
-- [Points System](Configuration:-Points.md) - Customize your points currency
-- [Cumulative Badges](Configuration:-Cumulative-Badges.md) - Progressive achievement badges
-- [Periodic Badges](Configuration:-Periodic-Badges.md) - Daily/weekly maintenance badges
-- [Notifications](Configuration:-Notifications.md) - Mobile notifications and smart alerts
+- [Kids and Parents](Configuration:-Kids-Parents) - Create profiles and assign parents
+- [Chores](Configuration:-Chores) - Configure chores with scheduling and approval
+- [Chores - Advanced Features](Configuration:-Chores-Advanced) - Per-kid customization and complex scheduling
+- [Rewards](Configuration:-Rewards) - Set up rewards kids can claim
+- [Points System](Configuration:-Points) - Customize your points currency
+- [Cumulative Badges](Configuration:-Cumulative-Badges) - Progressive achievement badges
+- [Periodic Badges](Configuration:-Periodic-Badges) - Daily/weekly maintenance badges
+- [Notifications](Configuration:-Notifications) - Mobile notifications and smart alerts
 
 ### 🔧 Services & Automation
 
 **Integrate with Home Assistant**: Services, automations, and advanced workflows.
 
-- [Services Reference](Services:-Reference.md) - Complete service documentation
-- [NFC Tag Chore Claiming](Examples:-NFC-Tags.md) - Physical chore cards
-- [Calendar-Based Scheduling](Examples:-Calendar-Scheduling.md) - Sync with calendars
-- [Overdue Chore Penalties](Examples:-Overdue-Penalties.md) - Automated accountability
+- [Services Reference](Services:-Reference) - Complete service documentation
+- [NFC Tag Chore Claiming](Examples:-NFC-Tags) - Physical chore cards
+- [Calendar-Based Scheduling](Examples:-Calendar-Scheduling) - Sync with calendars
+- [Overdue Chore Penalties](Examples:-Overdue-Penalties) - Automated accountability
 
 ### 📖 Advanced Topics
 
 **Power user features**: Access control, bonuses/penalties, dashboard integration.
 
-- [Access Control](Access-Control:-Overview-&-Best-Practices.md) - User roles and permissions
-- [Bonuses & Penalties](Bonuses-&-Penalties:-Overview-&-Examples.md) - Manual adjustments
-- [Dashboard Integration](Advanced:-Dashboard.md) - Auto-populating UI dashboard
-- [Badge Gamification](Advanced:-Badges-Overview.md) - Badge psychology and design
-- [Challenges & Achievements](Challenges-&-Achievements:-Overview-&-Functionality.md) - Legacy features ⚠️
+- [Access Control](Access-Control:-Overview-&-Best-Practices) - User roles and permissions
+- [Bonuses & Penalties](Bonuses-&-Penalties:-Overview-&-Examples) - Manual adjustments
+- [Dashboard Integration](Advanced:-Dashboard) - Auto-populating UI dashboard
+- [Badge Gamification](Advanced:-Badges-Overview) - Badge psychology and design
+- [Challenges & Achievements](Challenges-&-Achievements:-Overview-&-Functionality) - Legacy features ⚠️
 
 ### 🆘 Support
 
 **Having issues?** Troubleshooting and common questions.
 
 - [FAQ](<Frequently-Asked-Questions-(FAQ).md>) - Frequently asked questions
-- [Troubleshooting](Troubleshooting:-KidsChores-Troubleshooting-Guide.md) - Common problems and solutions
+- [Troubleshooting](Troubleshooting:-KidsChores-Troubleshooting-Guide) - Common problems and solutions
 
 ### 📚 Technical Reference
 
 **For developers and advanced users**: Entity details, state mapping, Jinja templates.
 
-- [Chores](Technical:-Chores.md) - Entity reference and automation patterns
-- [Badge Entities](Technical:-Badge-Entities.md) - Badge sensor details
-- [Configuration Detail](Technical:-Configuration.md) - Config/Options flow deep dive
-- [Entities & States](Technical:-Entities-States.md) - Complete entity documentation
-- [Services](Technical:-Services-Legacy.md) - Technical service documentation
+- [Chores](Technical:-Chores) - Entity reference and automation patterns
+- [Badge Entities](Technical:-Badge-Entities) - Badge sensor details
+- [Configuration Detail](Technical:-Configuration) - Config/Options flow deep dive
+- [Entities & States](Technical:-Entities-States) - Complete entity documentation
+- [Services](Technical:-Services-Legacy) - Technical service documentation
 
 ---
 
@@ -83,11 +83,11 @@ This documentation is organized to match how you'll use KidsChores:
 
 **Most Common Starting Points**:
 
-- 🎯 **[Install KidsChores](Getting-Started:-Installation.md)** - Get started in 10 minutes
-- 🌟 **[Creative Setup Ideas](Getting-Started:-Scenarios.md)** - Gaming, classic, and theme-based families
-- 📋 **[Configure Your First Chore](Configuration:-Chores.md)** - Step-by-step chore setup
-- 🏆 **[Create Badge System](Configuration:-Badges-Cumulative.md)** - Motivate with progression
-- 🤖 **[Services Overview](Services:-Reference.md)** - Integrate with automations
+- 🎯 **[Install KidsChores](Getting-Started:-Installation)** - Get started in 10 minutes
+- 🌟 **[Creative Setup Ideas](Getting-Started:-Scenarios)** - Gaming, classic, and theme-based families
+- 📋 **[Configure Your First Chore](Configuration:-Chores)** - Step-by-step chore setup
+- 🏆 **[Create Badge System](Configuration:-Badges-Cumulative)** - Motivate with progression
+- 🤖 **[Services Overview](Services:-Reference)** - Integrate with automations
 
 ---
 
@@ -97,7 +97,7 @@ This documentation is organized to match how you'll use KidsChores:
 
 - 💬 **[Community Discussion](https://github.com/ad-ha/kidschores-ha/discussions)** - Ask questions, share setups
 - 🐛 **[Report Issues](https://github.com/ad-ha/kidschores-ha/issues)** - Bug reports and feature requests
-- 📖 **[Troubleshooting Guide](Troubleshooting:-KidsChores-Troubleshooting-Guide.md)** - Common problems solved
+- 📖 **[Troubleshooting Guide](Troubleshooting:-KidsChores-Troubleshooting-Guide)** - Common problems solved
 - ❓ **[FAQ](<Frequently-Asked-Questions-(FAQ).md>)** - Quick answers
 
 ---
@@ -130,4 +130,4 @@ Looking for documentation for versions before 0.5.0?
 **Current Version**: v0.5.0
 **Last Updated**: January 2026
 
-**Ready to get started?** → [Installation and Setup](Getting-Started:-Installation.md)
+**Ready to get started?** → [Installation and Setup](Getting-Started:-Installation)

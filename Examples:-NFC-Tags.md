@@ -330,7 +330,7 @@ mode: single
 
 ## Related Documentation
 
-- **[Services Reference](Services:-Reference.md)** - Full service action documentation
-- **[Chore Configuration Guide](Configuration:-Chores.md)** - Setting up chores
-- **[Configuration: Kids and Parents](Configuration:-Kids-Parents.md)** - User account linking
+- **[Services Reference](Services:-Reference)** - Full service action documentation
+- **[Chore Configuration Guide](Configuration:-Chores)** - Setting up chores
+- **[Configuration: Kids and Parents](Configuration:-Kids-Parents)** - User account linking
 - **Home Assistant NFC Documentation** - [https://www.home-assistant.io/integrations/tag/](https://www.home-assistant.io/integrations/tag/)

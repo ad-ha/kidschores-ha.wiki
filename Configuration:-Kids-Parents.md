@@ -41,7 +41,7 @@ Each kid gets a device with entities including:
 - **Bonus/penalty buttons** - Per bonus/penalty
 - **`calendar.kc_<kid>`** - Due dates
 
-**Full Details**: See [Technical Reference: Entities & States](Technical:-Entities-States.md) for complete entity list and attributes.
+**Full Details**: See [Technical Reference: Entities & States](Technical:-Entities-States) for complete entity list and attributes.
 
 ### Managing Kids
 
@@ -170,7 +170,7 @@ When **Allow Chore Assignment** is enabled, a **shadow kid** is created, allowin
 ## Related Documentation
 
 - [Quick Start Guide](Quick-Start-Guide) - First-time setup
-- [Technical Reference: Entities & States](Technical:-Entities-States.md) - Complete entity details
+- [Technical Reference: Entities & States](Technical:-Entities-States) - Complete entity details
 - [Service: Shadow Kid Linking User Guide](Service:-Shadow-Kid-Linking-User-Guide) - Advanced shadow kid management
 - [Dashboard: Auto-Populating UI](Dashboard:-Auto-Populating-UI) - Dashboard helper usage
 

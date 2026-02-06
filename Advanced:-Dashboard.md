@@ -2,7 +2,7 @@
 
 **Target Audience**: Users wanting auto-populating dashboards
 **Prerequisites**: KidsChores integration installed and configured
-**Related**: [Quick Start Guide](Getting-Started:-Quick-Start.md)
+**Related**: [Quick Start Guide](Getting-Started:-Quick-Start)
 
 ---
 
@@ -307,9 +307,9 @@ pref_label_filter: "pets"
 
 ## Related Documentation
 
-- **[Quick Start Guide](Getting-Started:-Quick-Start.md)** - Basic entity overview
-- **[Technical Reference: Entities & States](Technical:-Entities-States.md)** - Complete entity documentation
-- **[Services Reference](Services:-Reference.md)** - Service calls from dashboard buttons
+- **[Quick Start Guide](Getting-Started:-Quick-Start)** - Basic entity overview
+- **[Technical Reference: Entities & States](Technical:-Entities-States)** - Complete entity documentation
+- **[Services Reference](Services:-Reference)** - Service calls from dashboard buttons
 
 ---
 

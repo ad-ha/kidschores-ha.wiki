@@ -1,7 +1,7 @@
 # Chore Advanced Features
 
 **Target Audience**: Power Users
-**Prerequisites**: Understanding of [Core Configuration](Configuration:-Chores.md)
+**Prerequisites**: Understanding of [Core Configuration](Configuration:-Chores)
 **Covers**: Per-kid customization, daily multi-times, custom scheduling
 
 ---
@@ -19,13 +19,13 @@ This guide covers advanced features for users who need per-kid customization, mu
 **When You Don't Need This**:
 
 - All kids do chores the same way → Use basic configuration
-- Standard daily/weekly/monthly scheduling → Use [Core Configuration Guide](Configuration:-Chores.md)
+- Standard daily/weekly/monthly scheduling → Use [Core Configuration Guide](Configuration:-Chores)
 
 > [!IMPORTANT] > **Per-Kid Schedule Helper**: The per-kid customization form appears automatically when you create an INDEPENDENT chore with **2 or more kids** assigned. Single-kid INDEPENDENT chores use the main form (data is stored the same way internally).
 
 **Related Documentation**:
 
-- [Chore Configuration Guide](Configuration:-Chores.md) - Basic setup
+- [Chore Configuration Guide](Configuration:-Chores) - Basic setup
 
 ---
 
@@ -330,17 +330,17 @@ This guide covers advanced chore features that enable sophisticated scheduling a
 
 **Need More Depth on Reset Behaviors?**
 
-- [Chore Approval & Reset Reference](Chore-Approval-Reset-Reference.md): All 6 reset types explained
+- [Chore Approval & Reset Reference](Chore-Approval-Reset-Reference): All 6 reset types explained
 - [Overdue Handling Types](Chore-Approval-Reset-Reference.md#overdue-handling): Behavior when past due date
 - [Pending Claim Actions](Chore-Approval-Reset-Reference.md#pending-claim-actions): What happens on reset
 
 **Ready to Implement?**
 
-- Review [Core Configuration Guide](Configuration:-Chores.md) if you need basics refresher
+- Review [Core Configuration Guide](Configuration:-Chores) if you need basics refresher
 - Test your schedule for a week before committing long-term
 - Use dashboard calendar view to visualize complex schedules
 
 **Questions?**
 
-- Check the [FAQ](FAQ.md) for common advanced feature questions
-- See [Tips & Tricks](Tips-&-Tricks:-Getting-Started.md) for creative scheduling ideas
+- Check the [FAQ](FAQ) for common advanced feature questions
+- See [Tips & Tricks](Tips-&-Tricks:-Getting-Started) for creative scheduling ideas
