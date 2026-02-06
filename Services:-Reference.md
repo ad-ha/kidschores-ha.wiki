@@ -981,7 +981,7 @@ automation:
           kid_name: "{{ trigger.event.data.user_name }}"
 ```
 
-**→ See**: [Automation Example: NFC Tag Chore Claiming](Examples:-NFC-Tags) - Complete guide with helper sensor setup, time-based selection, and multi-kid patterns
+**→ See**: [Automation Example: NFC Tag Chore Claiming](Examples%3A-NFC-Tags) - Complete guide with helper sensor setup, time-based selection, and multi-kid patterns
 
 ### Example 2: Calendar-Based Chore Scheduling
 
@@ -999,7 +999,7 @@ automation:
           due_date: "{{ trigger.calendar_event.start }}"
 ```
 
-**→ See**: [Automation Example: Calendar-Based Chore Scheduling](Examples:-Calendar-Scheduling) - Detailed calendar integration patterns, lookahead windows, and multi-chore strategies
+**→ See**: [Automation Example: Calendar-Based Chore Scheduling](Examples%3A-Calendar-Scheduling) - Detailed calendar integration patterns, lookahead windows, and multi-chore strategies
 
 ### Example 3: Automatic Overdue Penalty
 
@@ -1022,7 +1022,7 @@ automation:
           reason: "Overdue chore penalty"
 ```
 
-**→ See**: [Automation Example: Overdue Chore Penalties](Examples:-Overdue-Penalties) - Variable penalties, grace periods, escalating patterns, and forgiveness strategies
+**→ See**: [Automation Example: Overdue Chore Penalties](Examples%3A-Overdue-Penalties) - Variable penalties, grace periods, escalating patterns, and forgiveness strategies
 
 > [!TIP]
 > **Automatic chore approval** is built into v0.5.0 through multiple mechanisms (One-Click Logic, parent authorization, etc.). For custom approval workflows, use the `approve_chore` service directly in your automations.
@@ -1033,7 +1033,7 @@ automation:
 
 Comprehensive step-by-step guides for common automation patterns:
 
-- **[NFC Tag Chore Claiming](Examples:-NFC-Tags)** (~520 lines)
+- **[NFC Tag Chore Claiming](Examples%3A-NFC-Tags)** (~520 lines)
   - NFC tag setup with helper sensor configuration
   - Basic single-chore claiming pattern
   - Time-based AM/PM selection (pet feeding)
@@ -1041,7 +1041,7 @@ Comprehensive step-by-step guides for common automation patterns:
   - Troubleshooting (unknown user, button press fails, logbook issues)
   - Best practices (physical placement, tag quality, security)
 
-- **[Calendar-Based Chore Scheduling](Examples:-Calendar-Scheduling)** (~660 lines)
+- **[Calendar-Based Chore Scheduling](Examples%3A-Calendar-Scheduling)** (~660 lines)
   - Calendar integration setup (Google, Local, iCloud)
   - Variable weekly schedules (trash pickup example)
   - Multi-chore calendar patterns
@@ -1050,7 +1050,7 @@ Comprehensive step-by-step guides for common automation patterns:
   - Debugging (event not found, date format errors)
   - Best practices (calendar organization, performance considerations)
 
-- **[Overdue Chore Penalties](Examples:-Overdue-Penalties)** (~500 lines)
+- **[Overdue Chore Penalties](Examples%3A-Overdue-Penalties)** (~500 lines)
   - Fixed penalty amounts (simple -10 points pattern)
   - Variable penalties (20% of chore points calculation)
   - Grace period implementation (30-minute buffer)
@@ -1095,8 +1095,8 @@ Comprehensive step-by-step guides for common automation patterns:
 
 ## Related Documentation
 
-- **[Chore Advanced Features](Configuration:-Chores-Advanced)** - Shared chores, multi-approval, completion criteria
-- **[Configuration: Points System](Configuration:-Points)** - Point economy, manual adjustments
-- **[Configuration: Rewards](Configuration:-Rewards)** - Reward redemption workflow
-- **[Technical Reference: Services](Technical:-Services-Legacy)** - Service implementation details, edge cases
-- **[Dashboard: Auto-Populating UI](Advanced:-Dashboard)** - Dashboard button integration
+- **[Chore Advanced Features](Configuration%3A-Chores-Advanced)** - Shared chores, multi-approval, completion criteria
+- **[Configuration: Points System](Configuration%3A-Points)** - Point economy, manual adjustments
+- **[Configuration: Rewards](Configuration%3A-Rewards)** - Reward redemption workflow
+- **[Technical Reference: Services](Technical%3A-Services-Legacy)** - Service implementation details, edge cases
+- **[Dashboard: Auto-Populating UI](Advanced%3A-Dashboard)** - Dashboard button integration

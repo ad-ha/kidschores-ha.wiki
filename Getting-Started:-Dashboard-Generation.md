@@ -111,6 +111,6 @@ To update an existing dashboard:
 
 ## Related Topics
 
-- [Dashboard Auto-Populating UI](Dashboard:-Auto-Populating-UI) - How dashboard cards fetch live data
-- [Advanced: Dashboard Customization](Advanced:-Dashboard) - Manual dashboard editing
+- [Dashboard Auto-Populating UI](Dashboard%3A-Auto-Populating-UI) - How dashboard cards fetch live data
+- [Advanced: Dashboard Customization](Advanced%3A-Dashboard) - Manual dashboard editing
 - [Sensors & Buttons](Sensors-&-Buttons) - Entity reference for dashboard usage

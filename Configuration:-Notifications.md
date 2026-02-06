@@ -203,7 +203,7 @@ The integration maintains separate translation files for each language:
 - Notification content (title, message, action buttons) are all translated
 - Translation sensor entities (`sensor.kc_ui_dashboard_lang_{code}`) provide localized strings
 
-For complete details on the translation architecture, see [ARCHITECTURE.md - Translation Architecture](https://github.com/ad-ha/kidschores-ha/blob/main/docs/ARCHITECTURE.md#translation-architecture).
+For complete details on the translation architecture, see [ARCHITECTURE.md - Translation Architecture](https%3A//github.com/ad-ha/kidschores-ha/blob/main/docs/ARCHITECTURE.md#translation-architecture).
 
 ---
 
@@ -213,14 +213,14 @@ To receive notifications, you must have the **Home Assistant Companion App** ins
 
 ### iOS Setup
 
-1. Install [Home Assistant Companion](https://apps.apple.com/app/home-assistant/id1099568401) from App Store
+1. Install [Home Assistant Companion](https%3A//apps.apple.com/app/home-assistant/id1099568401) from App Store
 2. Log in to your Home Assistant instance
 3. Enable notifications when prompted
 4. Note your device's notification service name (e.g., `notify.mobile_app_iphone`)
 
 ### Android Setup
 
-1. Install [Home Assistant Companion](https://play.google.com/store/apps/details?id=io.homeassistant.companion.android) from Google Play
+1. Install [Home Assistant Companion](https%3A//play.google.com/store/apps/details?id=io.homeassistant.companion.android) from Google Play
 2. Log in to your Home Assistant instance
 3. Enable notifications when prompted
 4. Note your device's notification service name (e.g., `notify.mobile_app_phone`)
@@ -268,10 +268,10 @@ Test notifications by:
 
 ## Technical Reference
 
-- **Implementation**: [`notification_helper.py`](https://github.com/ad-ha/kidschores-ha/blob/main/custom_components/kidschores/notification_helper.py)
-- **Action Handler**: [`notification_action_handler.py`](https://github.com/ad-ha/kidschores-ha/blob/main/custom_components/kidschores/notification_action_handler.py)
-- **Translation System**: See [ARCHITECTURE.md - Translation Architecture](https://github.com/ad-ha/kidschores-ha/blob/main/docs/ARCHITECTURE.md#translation-architecture)
-- **All 17 Events Documented**: See [NOTIFICATION_REFACTOR_IN-PROCESS.md](https://github.com/ad-ha/kidschores-ha/blob/main/docs/in-process/NOTIFICATION_REFACTOR_IN-PROCESS.md#notification-event-reference)
+- **Implementation**: [`notification_helper.py`](https%3A//github.com/ad-ha/kidschores-ha/blob/main/custom_components/kidschores/notification_helper.py)
+- **Action Handler**: [`notification_action_handler.py`](https%3A//github.com/ad-ha/kidschores-ha/blob/main/custom_components/kidschores/notification_action_handler.py)
+- **Translation System**: See [ARCHITECTURE.md - Translation Architecture](https%3A//github.com/ad-ha/kidschores-ha/blob/main/docs/ARCHITECTURE.md#translation-architecture)
+- **All 17 Events Documented**: See [NOTIFICATION_REFACTOR_IN-PROCESS.md](https%3A//github.com/ad-ha/kidschores-ha/blob/main/docs/in-process/NOTIFICATION_REFACTOR_IN-PROCESS.md#notification-event-reference)
 
 ---
 

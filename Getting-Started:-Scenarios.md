@@ -2,7 +2,7 @@
 
 **Target Audience**: New Users Looking for Creative Setup Ideas
 **Time to Read**: 10 minutes
-**Prerequisites**: [Installation and Setup](Getting-Started:-Installation) complete
+**Prerequisites**: [Installation and Setup](Getting-Started%3A-Installation) complete
 
 > [!TIP]
 > These scenarios are designed to spark your creativity! Mix and match ideas from different families to create your perfect chore system.
@@ -266,16 +266,16 @@ Rotating themes keep system fresh:
 
 **Ready to set up your system?**
 
-1. **[Configuration: Kids and Parents](Configuration:-Kids-Parents)** - Create your family profiles
-2. **[Configuration: Chores](Configuration:-Chores)** - Set up your chores
-3. **[Configuration: Cumulative Badges](Configuration:-Badges-Cumulative)** - Create badge progression
-4. **[Configuration: Periodic Badges](Configuration:-Badges-Periodic)** - Add seasonal or maintenance badges
-5. **[Configuration: Rewards](Configuration:-Rewards)** - Set up your rewards
+1. **[Configuration: Kids and Parents](Configuration%3A-Kids-Parents)** - Create your family profiles
+2. **[Configuration: Chores](Configuration%3A-Chores)** - Set up your chores
+3. **[Configuration: Cumulative Badges](Configuration%3A-Badges-Cumulative)** - Create badge progression
+4. **[Configuration: Periodic Badges](Configuration%3A-Badges-Periodic)** - Add seasonal or maintenance badges
+5. **[Configuration: Rewards](Configuration%3A-Rewards)** - Set up your rewards
 
 **Need more inspiration?**
 
-- [Badge Gamification](Advanced:-Badges-Overview) - Deep dive into badge psychology and design
-- [Automation Examples](Examples:-NFC-Tags) - Advanced automation ideas
+- [Badge Gamification](Advanced%3A-Badges-Overview) - Deep dive into badge psychology and design
+- [Automation Examples](Examples%3A-NFC-Tags) - Advanced automation ideas
 
 ---
 

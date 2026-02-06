@@ -11,7 +11,7 @@
 Automatically apply point penalties when chores become overdue. Creates accountability and motivates timely completion without constant parent reminders.
 
 > [!NOTE]
-> **New in v0.5.0**: [Periodic Badges](Configuration:-Periodic-Badges) now include sophisticated penalty systems built-in. If you're tracking daily/weekly completion patterns, consider using Periodic Badges with Strict Mode and penalties instead of custom automations. This automation pattern is still useful for specific use cases not covered by badges.
+> **New in v0.5.0**: [Periodic Badges](Configuration%3A-Periodic-Badges) now include sophisticated penalty systems built-in. If you're tracking daily/weekly completion patterns, consider using Periodic Badges with Strict Mode and penalties instead of custom automations. This automation pattern is still useful for specific use cases not covered by badges.
 
 **What You'll Learn**:
 
@@ -760,6 +760,6 @@ actions:
 
 ## Related Documentation
 
-- **[Services Reference](Services:-Reference)** - `apply_penalty`, `reset_overdue_chores` service documentation
-- **[Configuration: Points System](Configuration:-Points)** - Points balance, bonuses, penalties
-- **[Chore Status and Recurrence Handling](Technical:-Chores)** - Overdue state logic
+- **[Services Reference](Services%3A-Reference)** - `apply_penalty`, `reset_overdue_chores` service documentation
+- **[Configuration: Points System](Configuration%3A-Points)** - Points balance, bonuses, penalties
+- **[Chore Status and Recurrence Handling](Technical%3A-Chores)** - Overdue state logic

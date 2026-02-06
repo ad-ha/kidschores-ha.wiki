@@ -15,7 +15,7 @@ KidsChores includes **built-in access controls** to ensure only authorized users
 ### 🔹 **Can a kid approve their own chores?**  
 No. Kids cannot approve their own or their siblings' chores if they are logged in with their own HA account. Only **parents and HA admins** have approval rights.  
 
-📖 **[Learn More: Access Control Overview & Best Practices →](https://github.com/ad-ha/kidschores-ha/wiki/Access-Control:-Overview-&-Best-Practices)**
+📖 **[Learn More: Access Control Overview & Best Practices →](https%3A//github.com/ad-ha/kidschores-ha/wiki/Access-Control%3A-Overview-&-Best-Practices)**
 
 ---
 
@@ -25,7 +25,7 @@ No. Kids cannot approve their own or their siblings' chores if they are logged i
 ### 🔹 **Using KidsChores for Grown Ups**  
 - You can **set up anyone as "kids"** in the system, and it will work the same way as it does for children.  
 - ⚠️ **Important Note:** A parent set up as a "kid" will be able to **claim and approve their own chores** since they have system permissions.  
-- If using this for **self-assigned chores**, consider setting up **[automatic approval](https://github.com/ad-ha/kidschores-ha/wiki/Tips-&-Tricks:--Configure-Automatic-Approval-of-Chores)** to prevent needing to **manually claim and approve your own chores**.  
+- If using this for **self-assigned chores**, consider setting up **[automatic approval](https%3A//github.com/ad-ha/kidschores-ha/wiki/Tips-&-Tricks%3A--Configure-Automatic-Approval-of-Chores)** to prevent needing to **manually claim and approve your own chores**.  
 
 ### 🔹 **Will the System Name Change?**  
 Despite the extensive capabilities of the system, there is **no plan to change the system’s name** from **KidsChores** at this time. The system will continue to be built around **family chore tracking**, with a primary focus on **kids and parental oversight**.  
@@ -57,7 +57,7 @@ When something isn’t working as expected, **effective troubleshooting** helps 
 To get the best help possible, follow the **KidsChores Troubleshooting Guide**, which walks through **log analysis, checking Developer Tools, and testing directly in Home Assistant** to determine if the issue is related to the integration or the dashboard.  
 
 🔹 **Full Troubleshooting Guide:**  
-[KidsChores Troubleshooting Guide](https://github.com/ad-ha/kidschores-ha/wiki/Troubleshooting:-KidsChores-Troubleshooting-Guide)  
+[KidsChores Troubleshooting Guide](https%3A//github.com/ad-ha/kidschores-ha/wiki/Troubleshooting%3A-KidsChores-Troubleshooting-Guide)  
 
 ---
 

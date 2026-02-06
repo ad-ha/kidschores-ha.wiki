@@ -3,7 +3,7 @@
 Get KidsChores up and running in your Home Assistant instance. This guide covers fresh installations for v0.5.0+.
 
 > [!TIP]
-> **Upgrading from v0.3.x or v0.4.x?** See [Backup and Restore Reference](Getting-Started:-Backup-Restore) for migration guidance.
+> **Upgrading from v0.3.x or v0.4.x?** See [Backup and Restore Reference](Getting-Started%3A-Backup-Restore) for migration guidance.
 
 ---
 
@@ -12,7 +12,7 @@ Get KidsChores up and running in your Home Assistant instance. This guide covers
 Before installing KidsChores, ensure you have:
 
 - **Home Assistant**: Version 2024.1.0 or higher
-- **HACS** (recommended): Installed and configured ([HACS installation guide](https://hacs.xyz/docs/installation/manual))
+- **HACS** (recommended): Installed and configured ([HACS installation guide](https%3A//hacs.xyz/docs/installation/manual))
 - **Storage**: ~5MB for integration files
 - **Network**: Internet access for installation (runs locally after install)
 
@@ -24,14 +24,14 @@ Before installing KidsChores, ensure you have:
 
 HACS provides automatic updates and easier management of custom integrations.
 
-1. **Ensure HACS is installed.** If you haven't yet installed HACS, follow the [HACS installation guide](https://hacs.xyz/docs/installation/manual).
+1. **Ensure HACS is installed.** If you haven't yet installed HACS, follow the [HACS installation guide](https%3A//hacs.xyz/docs/installation/manual).
 2. In Home Assistant, navigate to **HACS**.
 3. Click the three-dot menu in the top-right corner and select **"Custom repositories"**.
-   ![Add Repository](https://github.com/user-attachments/assets/0c36fafb-8b1f-424f-b9bb-3b32f674c0ea)
+   ![Add Repository](https%3A//github.com/user-attachments/assets/0c36fafb-8b1f-424f-b9bb-3b32f674c0ea)
 4. Enter the repository URL:
    `https://github.com/ad-ha/kidschores-ha`
 5. Select **"Integration"** from the Category dropdown and click **"ADD"**.
-   ![Select Category](https://github.com/user-attachments/assets/d5480cc6-efb1-4238-b5d1-a31193d3353d)
+   ![Select Category](https%3A//github.com/user-attachments/assets/d5480cc6-efb1-4238-b5d1-a31193d3353d)
 6. Search for **"KidsChores"** in HACS and install the integration.
 7. **Restart Home Assistant** to apply the changes.
 
@@ -42,7 +42,7 @@ HACS provides automatic updates and easier management of custom integrations.
 For users who prefer manual installation or don't use HACS.
 
 1. **Download Latest Release**
-   Visit the [KidsChores GitHub releases page](https://github.com/ad-ha/kidschores-ha/releases) and download the latest version.
+   Visit the [KidsChores GitHub releases page](https%3A//github.com/ad-ha/kidschores-ha/releases) and download the latest version.
 
 2. **Extract Files**
    Unzip the downloaded file to access the `kidschores` directory.
@@ -87,7 +87,7 @@ After installation and restart, configure KidsChores through the Home Assistant 
    Type "KidsChores" in the search box and select it
 
    > [!NOTE]
-   > You can also use this direct link: [Add KidsChores Integration](https://my.home-assistant.io/redirect/config_flow_start?domain=kidschores)
+   > You can also use this direct link: [Add KidsChores Integration](https%3A//my.home-assistant.io/redirect/config_flow_start?domain=kidschores)
 
 ---
 
@@ -101,7 +101,7 @@ When you first add the KidsChores integration, the **Data Recovery Options** dia
 
 **Other options** (for advanced scenarios):
 
-- If you have an existing backup or data file, see [Backup and Restore Reference](Getting-Started:-Backup-Restore) for guidance on using these recovery options
+- If you have an existing backup or data file, see [Backup and Restore Reference](Getting-Started%3A-Backup-Restore) for guidance on using these recovery options
 
 > [!TIP] > **Keep it simple!** The configuration wizard only requires setting up your **Points System**. We strongly recommend starting there, then reviewing the guides before adding kids, parents, and chores. Adding 20 chores during initial setup wastes time - add them one at a time as you learn the system.
 
@@ -118,10 +118,10 @@ This name appears throughout the integration (sensors, notifications, dashboards
 
 You _can_ add kids, parents, and chores during setup, but we recommend new user skip or add minimal items in these steps initially:
 
-- Review the [Quick Start Guide](Getting-Started:-Quick-Start) first
+- Review the [Quick Start Guide](Getting-Started%3A-Quick-Start) first
 - Understand the workflow before creating entities
 - Add them one at a time through Options Flow after reviewing relevant guides:
-  - **[Kids and Parents Guide](Configuration:-Kids-Parents)** - Learn about user management
+  - **[Kids and Parents Guide](Configuration%3A-Kids-Parents)** - Learn about user management
   - **[Chores Guide](Chores)** - Understand chore configuration options
 
 **To skip**: Simply click **"Submit"** without filling in optional fields, or close the wizard after completing Points setup.
@@ -137,22 +137,22 @@ After completing setup, verify the integration loaded successfully:
 You should see **KidsChores** listed with a checkmark.
 
 > [!NOTE]
-> To view specific sensors and entities created, see the [Entities Overview](Technical:-Entities-States) guide.
+> To view specific sensors and entities created, see the [Entities Overview](Technical%3A-Entities-States) guide.
 
 ---
 
 ## Next Steps
 
-**Start here**: **[Quick Start Guide](Getting-Started:-Quick-Start)** - Walk through creating your first kid, parent, and chore with a complete workflow demonstration.
+**Start here**: **[Quick Start Guide](Getting-Started%3A-Quick-Start)** - Walk through creating your first kid, parent, and chore with a complete workflow demonstration.
 
 After completing the Quick Start, explore:
 
-- **[Kids and Parents Guide](Configuration:-Kids-Parents)** - User management and parent approvals
+- **[Kids and Parents Guide](Configuration%3A-Kids-Parents)** - User management and parent approvals
 - **[Chores Guide](Chores)** - Chore configuration and scheduling options
 - **[Rewards Guide](Rewards)** - Create a reward redemption system
 - **[Badges Guide](Badges)** - Set up badges to motivate kids with milestones
-- **[Entities Overview](Technical:-Entities-States)** - Understand all entities created
-- **[Services Reference](Services:-Reference)** - Automate with KidsChores services
+- **[Entities Overview](Technical%3A-Entities-States)** - Understand all entities created
+- **[Services Reference](Services%3A-Reference)** - Automate with KidsChores services
 
 ---
 
@@ -175,7 +175,7 @@ The conguration setting allow you to manage all aspectes of the integration:
 
 ### Backup Your Configuration
 
-See [Backup and Restore Reference](Getting-Started:-Backup-Restore) for:
+See [Backup and Restore Reference](Getting-Started%3A-Backup-Restore) for:
 
 - Backing up your KidsChores data
 - Migrating between Home Assistant instances
@@ -225,9 +225,9 @@ See [Backup and Restore Reference](Getting-Started:-Backup-Restore) for:
 
 - **[FAQ](Frequently-Asked-Questions)** - Common questions answered
 - **[Troubleshooting Guide](Troubleshooting-Guide)** - Detailed troubleshooting
-- **[Community Forum](https://community.home-assistant.io/t/kidschores-family-chore-management-integration)** - Ask questions, share ideas
-- **[GitHub Issues](https://github.com/ad-ha/kidschores-ha/issues)** - Report bugs, request features
+- **[Community Forum](https%3A//community.home-assistant.io/t/kidschores-family-chore-management-integration)** - Ask questions, share ideas
+- **[GitHub Issues](https%3A//github.com/ad-ha/kidschores-ha/issues)** - Report bugs, request features
 
 ---
 
-**Important**: Please report any installation issues via [GitHub Issues](https://github.com/ad-ha/kidschores-ha/issues) so we can improve this guide.
+**Important**: Please report any installation issues via [GitHub Issues](https%3A//github.com/ad-ha/kidschores-ha/issues) so we can improve this guide.

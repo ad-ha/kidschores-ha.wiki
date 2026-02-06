@@ -233,11 +233,11 @@ Manual +10 button → Kid gets exactly 10 (no multiplier)
 
 ## Related Documentation
 
-- [Configuration: Kids and Parents](Configuration:-Kids-and-Parents) - Set up kids to track points
+- [Configuration: Kids and Parents](Configuration%3A-Kids-and-Parents) - Set up kids to track points
 - [Chore Configuration Guide](Chore-Configuration-Guide) - Primary way to earn points
-- [Configuration: Rewards](Configuration:-Rewards) - Primary way to spend points
-- [Configuration: Badges](Configuration:-Badges) - Points multipliers (coming soon)
-- [Technical Reference: Entities & States](Technical:-Entities-States) - Complete entity details
+- [Configuration: Rewards](Configuration%3A-Rewards) - Primary way to spend points
+- [Configuration: Badges](Configuration%3A-Badges) - Points multipliers (coming soon)
+- [Technical Reference: Entities & States](Technical%3A-Entities-States) - Complete entity details
 
 ---
 

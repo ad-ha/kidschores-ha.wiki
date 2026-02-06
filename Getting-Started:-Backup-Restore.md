@@ -305,8 +305,8 @@ The custom backup system ensures:
 
 If you experience backup or restore issues:
 
-- **[GitHub Issues](https://github.com/ad-ha/kidschores-ha/issues)** - Report backup system bugs
-- **[Community Forum](https://community.home-assistant.io/t/kidschores-family-chore-management-integration)** - Ask for help with recovery
+- **[GitHub Issues](https%3A//github.com/ad-ha/kidschores-ha/issues)** - Report backup system bugs
+- **[Community Forum](https%3A//community.home-assistant.io/t/kidschores-family-chore-management-integration)** - Ask for help with recovery
 
 When reporting issues, include:
 

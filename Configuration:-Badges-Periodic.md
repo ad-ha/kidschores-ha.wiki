@@ -3,7 +3,7 @@
 **Version**: v0.5.0+
 **Last Updated**: January 2026
 **Tier**: Configuration Guide
-**Related**: [Badge Gamification](Advanced:-Badges-Overview) | [Badge Periodic Advanced](Advanced:-Badges-Periodic) | [Badge Entities Detail](Technical:-Badge-Entities)
+**Related**: [Badge Gamification](Advanced%3A-Badges-Overview) | [Badge Periodic Advanced](Advanced%3A-Badges-Periodic) | [Badge Entities Detail](Technical%3A-Badge-Entities)
 
 ---
 
@@ -169,7 +169,7 @@ Periodic and daily badges share most configuration fields. Daily badges omit the
 - Use for accountability contracts ("No Sass Contract" with privilege loss)
 
 > [!CAUTION]
-> Penalties can frustrate kids if overused. Balance consequences with achievable goals. See [Badge Periodic Advanced](Advanced:-Badges-Periodic.md#contract-penalty-patterns) for best practices.
+> Penalties can frustrate kids if overused. Balance consequences with achievable goals. See [Badge Periodic Advanced](Advanced%3A-Badges-Periodic.md#contract-penalty-patterns) for best practices.
 
 ---
 
@@ -631,7 +631,7 @@ Don't configure penalty in both locations.
 
 **Cause**: Badge configured to track shared chore, but sibling completed it first (chore now claimed).
 
-**Solution**: See [Badge Periodic Advanced: Shared First Conflict Trap](Advanced:-Badges-Periodic.md#the-shared-first-conflict-trap) for detailed explanation and workarounds:
+**Solution**: See [Badge Periodic Advanced: Shared First Conflict Trap](Advanced%3A-Badges-Periodic.md#the-shared-first-conflict-trap) for detailed explanation and workarounds:
 
 - Use "minimum X chores" target types (counts ANY chore, not specific ones)
 - Don't filter badges to shared chores if fairness is concern
@@ -659,27 +659,27 @@ Don't configure penalty in both locations.
 
 ### Conceptual
 
-- **[Badge Gamification](Advanced:-Badges-Overview)** - Badge system overview (ranks vs missions)
-- **[Getting Started: Badges](Getting-Started:-Your-First-Badges)** - Badge creation walkthrough
+- **[Badge Gamification](Advanced%3A-Badges-Overview)** - Badge system overview (ranks vs missions)
+- **[Getting Started: Badges](Getting-Started%3A-Your-First-Badges)** - Badge creation walkthrough
 
 ### Configuration
 
-- **[Configuration: Cumulative Badges](Configuration:-Cumulative-Badges)** - Rank-based badge configuration
+- **[Configuration: Cumulative Badges](Configuration%3A-Cumulative-Badges)** - Rank-based badge configuration
 
 ### Advanced
 
-- **[Badge Periodic Advanced](Advanced:-Badges-Periodic)** - Advanced mechanics (scope filtering, strict mode, penalty patterns, shared conflicts)
-- **[Badge Cumulative Advanced](Advanced:-Badges-Cumulative)** - Multiplier engine (for comparison)
+- **[Badge Periodic Advanced](Advanced%3A-Badges-Periodic)** - Advanced mechanics (scope filtering, strict mode, penalty patterns, shared conflicts)
+- **[Badge Cumulative Advanced](Advanced%3A-Badges-Cumulative)** - Multiplier engine (for comparison)
 
 ### Technical
 
-- **[Technical Reference: Badge Entities Detail](Technical:-Badge-Entities)** - Sensor entity attributes
-- **[Technical Reference: Configuration Detail](Technical:-Configuration)** - Config/options flow architecture
+- **[Technical Reference: Badge Entities Detail](Technical%3A-Badge-Entities)** - Sensor entity attributes
+- **[Technical Reference: Configuration Detail](Technical%3A-Configuration)** - Config/options flow architecture
 
 ---
 
 **Next Steps**:
 
-- Create your first periodic badge: [Getting Started: Badges](Getting-Started:-Scenarios)
-- Understand advanced tactics: [Badge Periodic Advanced](Advanced:-Badges-Periodic)
-- Combine with cumulative ranks: [Badge Gamification](Advanced:-Badges-Overview)
+- Create your first periodic badge: [Getting Started: Badges](Getting-Started%3A-Scenarios)
+- Understand advanced tactics: [Badge Periodic Advanced](Advanced%3A-Badges-Periodic)
+- Combine with cumulative ranks: [Badge Gamification](Advanced%3A-Badges-Overview)

@@ -2,7 +2,7 @@
 
 **Target Audience**: Users wanting auto-populating dashboards
 **Prerequisites**: KidsChores integration installed and configured
-**Related**: [Quick Start Guide](Getting-Started:-Quick-Start)
+**Related**: [Quick Start Guide](Getting-Started%3A-Quick-Start)
 
 ---
 
@@ -74,12 +74,12 @@ The dashboard helper pre-processes data for efficient template rendering:
 
 ### Repository
 
-**Dashboard Repository**: [kidschores-ha-dashboard](https://github.com/ccpk1/kidschores-ha-dashboard)
+**Dashboard Repository**: [kidschores-ha-dashboard](https%3A//github.com/ccpk1/kidschores-ha-dashboard)
 
 ### Quick Install
 
 1. **Download Dashboard YAML**:
-   - Visit the [dashboard repository](https://github.com/ccpk1/kidschores-ha-dashboard)
+   - Visit the [dashboard repository](https%3A//github.com/ccpk1/kidschores-ha-dashboard)
    - Download `kc_dashboard_all.yaml`
 
 2. **Create Dashboard in Home Assistant**:
@@ -307,16 +307,16 @@ pref_label_filter: "pets"
 
 ## Related Documentation
 
-- **[Quick Start Guide](Getting-Started:-Quick-Start)** - Basic entity overview
-- **[Technical Reference: Entities & States](Technical:-Entities-States)** - Complete entity documentation
-- **[Services Reference](Services:-Reference)** - Service calls from dashboard buttons
+- **[Quick Start Guide](Getting-Started%3A-Quick-Start)** - Basic entity overview
+- **[Technical Reference: Entities & States](Technical%3A-Entities-States)** - Complete entity documentation
+- **[Services Reference](Services%3A-Reference)** - Service calls from dashboard buttons
 
 ---
 
 ## Dashboard Repository
 
 **Full documentation, examples, and updates**:
-🔗 **[kidschores-ha-dashboard GitHub Repository](https://github.com/ccpk1/kidschores-ha-dashboard)**
+🔗 **[kidschores-ha-dashboard GitHub Repository](https%3A//github.com/ccpk1/kidschores-ha-dashboard)**
 
 **Includes**:
 

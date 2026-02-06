@@ -22,20 +22,20 @@ This guide walks through a **real-world example** of tracking **feeding the cat*
 
 ### **📺 Dashboard Alert Example**  
 A **visual alert** that can be placed on any of your home assistant dashboards and only shows when a task is **overdue**:  
-![image](https://github.com/user-attachments/assets/4313f603-34d3-49d1-9e56-fdb8adcfdbf7)  
+![image](https%3A//github.com/user-attachments/assets/4313f603-34d3-49d1-9e56-fdb8adcfdbf7)  
 
 ---
 
 ### **📱 Dashboard Alert Acknowledgement Example**  
 Reminders are **sent at increasing intervals** until the alert is acknowledged or the chore is completed:  
-![image](https://github.com/user-attachments/assets/e5c120a1-3921-4523-b4c5-a7f2f8389a50)  
+![image](https%3A//github.com/user-attachments/assets/e5c120a1-3921-4523-b4c5-a7f2f8389a50)  
 
 ---
 
 ### **🛠️ How to Implement This**  
 
 1️⃣ **Start with the Basics** – Learn how to implement Home Assistant's **Alerts** effectively with this guide:  
-🔗 [**Simple and Effective Alerting**](https://community.home-assistant.io/t/simple-and-effective-alerting/394027?u=ccpk1)  
+🔗 [**Simple and Effective Alerting**](https%3A//community.home-assistant.io/t/simple-and-effective-alerting/394027?u=ccpk1)  
 
 2️⃣ **Apply Advanced Logic** – Once familiar with the basics, try a simple example from that guide.  You can come back here to reference the chore sensor names and get a feel for how it fits together.  Once you have that down, you can work your way up to more advanced **multi-chore configuration** with **custom messages** if your situation requires it.
 

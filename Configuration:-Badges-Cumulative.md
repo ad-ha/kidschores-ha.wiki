@@ -1,7 +1,7 @@
 # Configuration: Cumulative Badges
 
 **Target Audience**: All Users
-**Prerequisites**: [Points System configured](Configuration:-Points), Kids created
+**Prerequisites**: [Points System configured](Configuration%3A-Points), Kids created
 **Covers**: Creating and configuring cumulative badges for lifetime achievement tracking
 
 ---
@@ -420,10 +420,10 @@ VIP Badge:
 
 ## Related Documentation
 
-- [Points System](Configuration:-Points) - Understanding points earning and spending
-- [Chores Configuration](Configuration:-Chores) - How kids earn points from chores
-- [Rewards Configuration](Configuration:-Rewards) - How kids spend points on rewards
-- [Technical Reference](Technical:-Entities-States) - Complete entity and attribute details
+- [Points System](Configuration%3A-Points) - Understanding points earning and spending
+- [Chores Configuration](Configuration%3A-Chores) - How kids earn points from chores
+- [Rewards Configuration](Configuration%3A-Rewards) - How kids spend points on rewards
+- [Technical Reference](Technical%3A-Entities-States) - Complete entity and attribute details
 
 ---
 

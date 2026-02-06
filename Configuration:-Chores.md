@@ -1,10 +1,10 @@
 # Chore Configuration Guide
 
-**Prerequisites**: Completed [Quick Start Guide](Getting-Started:-Quick-Start)
+**Prerequisites**: Completed [Quick Start Guide](Getting-Started%3A-Quick-Start)
 **Time to Read**: 15-20 minutes
 
 > [!NOTE]
-> This guide covers the core configuration options you'll use for most chores. For advanced features like per-kid schedules and custom intervals, see [Advanced Features Guide](Configuration:-Chores-Advanced).
+> This guide covers the core configuration options you'll use for most chores. For advanced features like per-kid schedules and custom intervals, see [Advanced Features Guide](Configuration%3A-Chores-Advanced).
 
 ---
 
@@ -110,7 +110,7 @@ Choose an icon that helps kids quickly recognize the chore:
 
 - Default: `mdi:broom` (cleaning broom)
 - Common examples: `mdi:bed`, `mdi:dog`, `mdi:book-open-variant`, `mdi:tooth`, `mdi:silverware-fork-knife`
-- Browse all icons at [Material Design Icons](https://pictogrammers.com/library/mdi/)
+- Browse all icons at [Material Design Icons](https%3A//pictogrammers.com/library/mdi/)
 
 ## Labels
 
@@ -1020,7 +1020,7 @@ Chore: "Do Dishes"
 **Result**: Chore alternates between kids by day of week. Alice can only claim Mon/Wed/Fri, Bob can only claim Tue/Thu/Sat/Sun.
 
 > [!TIP]
-> Per-kid applicable days (available through **Settings → Configure** after initial setup) are perfect for rotating schedules or age-based responsibilities. See [Advanced Features](Configuration:-Chores-Advanced.md#per-kid-applicable-days) for details.
+> Per-kid applicable days (available through **Settings → Configure** after initial setup) are perfect for rotating schedules or age-based responsibilities. See [Advanced Features](Configuration%3A-Chores-Advanced.md#per-kid-applicable-days) for details.
 
 ---
 
@@ -1324,7 +1324,7 @@ Points: 15
 
 **Mastered the basics?** Continue learning:
 
-- **[Advanced Features Guide](Configuration:-Chores-Advanced)** - Per-kid customization, custom intervals, complex scheduling
+- **[Advanced Features Guide](Configuration%3A-Chores-Advanced)** - Per-kid customization, custom intervals, complex scheduling
 - **[Tips & Tricks](Tips-&-Tricks-Automations-with-KidsChores)** - Automations, dashboard examples, advanced use cases
 
 **Questions?** Check the [FAQ](FAQ) or join the community discussion.

@@ -1,7 +1,7 @@
 # Chore Advanced Features
 
 **Target Audience**: Power Users
-**Prerequisites**: Understanding of [Core Configuration](Configuration:-Chores)
+**Prerequisites**: Understanding of [Core Configuration](Configuration%3A-Chores)
 **Covers**: Per-kid customization, daily multi-times, custom scheduling
 
 ---
@@ -19,13 +19,13 @@ This guide covers advanced features for users who need per-kid customization, mu
 **When You Don't Need This**:
 
 - All kids do chores the same way → Use basic configuration
-- Standard daily/weekly/monthly scheduling → Use [Core Configuration Guide](Configuration:-Chores)
+- Standard daily/weekly/monthly scheduling → Use [Core Configuration Guide](Configuration%3A-Chores)
 
 > [!IMPORTANT] > **Per-Kid Schedule Helper**: The per-kid customization form appears automatically when you create an INDEPENDENT chore with **2 or more kids** assigned. Single-kid INDEPENDENT chores use the main form (data is stored the same way internally).
 
 **Related Documentation**:
 
-- [Chore Configuration Guide](Configuration:-Chores) - Basic setup
+- [Chore Configuration Guide](Configuration%3A-Chores) - Basic setup
 
 ---
 
@@ -318,8 +318,8 @@ This guide covers advanced chore features that enable sophisticated scheduling a
 
 **Prerequisites Check**:
 
-- ✅ You understand [completion modes](Configuration:-Chores.md#completion-modes) (INDEPENDENT, SHARED_ALL, SHARED_FIRST)
-- ✅ You know how [scheduling works](Configuration:-Chores.md#scheduling--recurrence) (frequency, applicable days)
+- ✅ You understand [completion modes](Configuration%3A-Chores.md#completion-modes) (INDEPENDENT, SHARED_ALL, SHARED_FIRST)
+- ✅ You know how [scheduling works](Configuration%3A-Chores.md#scheduling--recurrence) (frequency, applicable days)
 - ✅ You're comfortable with basic chore configuration
 
 **Important**: Most features in this guide **require INDEPENDENT completion mode** (per-kid applicable days, per-kid due dates) because they need individual tracking per kid. However, **daily multi-times works with all completion modes** - SHARED chores can have multiple time slots per day.
@@ -336,11 +336,11 @@ This guide covers advanced chore features that enable sophisticated scheduling a
 
 **Ready to Implement?**
 
-- Review [Core Configuration Guide](Configuration:-Chores) if you need basics refresher
+- Review [Core Configuration Guide](Configuration%3A-Chores) if you need basics refresher
 - Test your schedule for a week before committing long-term
 - Use dashboard calendar view to visualize complex schedules
 
 **Questions?**
 
 - Check the [FAQ](FAQ) for common advanced feature questions
-- See [Tips & Tricks](Tips-&-Tricks:-Getting-Started) for creative scheduling ideas
+- See [Tips & Tricks](Tips-&-Tricks%3A-Getting-Started) for creative scheduling ideas

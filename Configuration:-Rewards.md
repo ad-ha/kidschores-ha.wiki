@@ -68,7 +68,7 @@ The reward sensor tracks comprehensive claim history and statistics:
 > Use these attributes in dashboards for reward analytics (e.g., most popular rewards, approval rates, spending trends).
 
 > [!NOTE]
-> See [Technical Reference: Entities & States](Technical:-Entities-States) for full entity list and details.
+> See [Technical Reference: Entities & States](Technical%3A-Entities-States) for full entity list and details.
 
 ---
 
@@ -85,7 +85,7 @@ The reward sensor tracks comprehensive claim history and statistics:
 
 ## Notifications
 
-Kid and parent notifications are sent when rewards are claimed, approved, or disapproved. Configure in the [Notifications step](Configuration:-Notifications).
+Kid and parent notifications are sent when rewards are claimed, approved, or disapproved. Configure in the [Notifications step](Configuration%3A-Notifications).
 
 ---
 
@@ -102,11 +102,11 @@ Kid and parent notifications are sent when rewards are claimed, approved, or dis
 
 ## Related Documentation
 
-- [Configuration: Kids and Parents](Configuration:-Kids-and-Parents) - Set up kids to claim rewards
-- [Configuration: Points System](Configuration:-Points-System) - Configure point earning and spending rules
+- [Configuration: Kids and Parents](Configuration%3A-Kids-and-Parents) - Set up kids to claim rewards
+- [Configuration: Points System](Configuration%3A-Points-System) - Configure point earning and spending rules
 - [Chore Configuration Guide](Chore-Configuration-Guide) - How kids earn points
-- [Technical Reference: Entities & States](Technical:-Entities-States) - Complete entity details
-- [Dashboard: Auto-Populating UI](Dashboard:-Auto-Populating-UI) - Display rewards in dashboard
+- [Technical Reference: Entities & States](Technical%3A-Entities-States) - Complete entity details
+- [Dashboard: Auto-Populating UI](Dashboard%3A-Auto-Populating-UI) - Display rewards in dashboard
 
 ---
 

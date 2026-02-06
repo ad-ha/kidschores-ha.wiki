@@ -22,7 +22,7 @@ This automation looks at upcoming events on your calendar and if it finds the ev
 #### **How It Works:**
 - **Trigger:** No trigger is defined in the example, so you can add that when you create the automation (e.g., **daily, weekly**).
 - **Lookup:** Searches the next **21 days** for the first event matching the `calendar_event_name` that you specified.
-- **Action:** Sets the due date for the chore you specified in chore_name using the [kidschores.set_chore_due_date ](https://github.com/ad-ha/kidschores-ha/wiki/Service:-Set-Chore-Due-Dates) service.
+- **Action:** Sets the due date for the chore you specified in chore_name using the [kidschores.set_chore_due_date ](https%3A//github.com/ad-ha/kidschores-ha/wiki/Service%3A-Set-Chore-Due-Dates) service.
 
 #### **Example Automation:**
 ```yaml
@@ -142,8 +142,8 @@ To set up this automation in Home Assistant, follow these steps:
 ### 📝 **Automation Logging**
 This automation **includes an action to log when it runs**, whether it **found the chore event**, and **the start time of the event** (if found). 
 
-![image](https://github.com/user-attachments/assets/fc7dae59-2387-4a2e-8560-b253e9c64a3f)
-![image](https://github.com/user-attachments/assets/85518758-140e-4357-9d36-7ee36aa77b84)
+![image](https%3A//github.com/user-attachments/assets/fc7dae59-2387-4a2e-8560-b253e9c64a3f)
+![image](https%3A//github.com/user-attachments/assets/85518758-140e-4357-9d36-7ee36aa77b84)
 
 
 

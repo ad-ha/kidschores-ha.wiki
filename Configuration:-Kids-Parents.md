@@ -41,7 +41,7 @@ Each kid gets a device with entities including:
 - **Bonus/penalty buttons** - Per bonus/penalty
 - **`calendar.kc_<kid>`** - Due dates
 
-**Full Details**: See [Technical Reference: Entities & States](Technical:-Entities-States) for complete entity list and attributes.
+**Full Details**: See [Technical Reference: Entities & States](Technical%3A-Entities-States) for complete entity list and attributes.
 
 ### Managing Kids
 
@@ -99,9 +99,9 @@ When **Allow Chore Assignment** is enabled, a **shadow kid** is created, allowin
 
 **Deletion:** Deleting parent deletes shadow kid and all entities.
 
-> [!NOTE] > **Existing Users—Upgrade Your Manual Kid Profile**: If you've been using a regular kid entity for yourself, use the one-time linking service in [Service: Shadow Kid Linking User Guide](Service:-Shadow-Kid-Linking-User-Guide) to migrate that kid to a parent's shadow kid account. This preserves all history and chore assignments without re-setup. Simply enabling **Allow Chore Assignment** on a new parent would create a duplicate shadow kid and lose your existing data.
+> [!NOTE] > **Existing Users—Upgrade Your Manual Kid Profile**: If you've been using a regular kid entity for yourself, use the one-time linking service in [Service: Shadow Kid Linking User Guide](Service%3A-Shadow-Kid-Linking-User-Guide) to migrate that kid to a parent's shadow kid account. This preserves all history and chore assignments without re-setup. Simply enabling **Allow Chore Assignment** on a new parent would create a duplicate shadow kid and lose your existing data.
 
-**Advanced:** For more details on linking and managing shadow kids, see [Service: Shadow Kid Linking User Guide](Service:-Shadow-Kid-Linking-User-Guide).
+**Advanced:** For more details on linking and managing shadow kids, see [Service: Shadow Kid Linking User Guide](Service%3A-Shadow-Kid-Linking-User-Guide).
 
 ### Parent Capability Tiers
 
@@ -170,9 +170,9 @@ When **Allow Chore Assignment** is enabled, a **shadow kid** is created, allowin
 ## Related Documentation
 
 - [Quick Start Guide](Quick-Start-Guide) - First-time setup
-- [Technical Reference: Entities & States](Technical:-Entities-States) - Complete entity details
-- [Service: Shadow Kid Linking User Guide](Service:-Shadow-Kid-Linking-User-Guide) - Advanced shadow kid management
-- [Dashboard: Auto-Populating UI](Dashboard:-Auto-Populating-UI) - Dashboard helper usage
+- [Technical Reference: Entities & States](Technical%3A-Entities-States) - Complete entity details
+- [Service: Shadow Kid Linking User Guide](Service%3A-Shadow-Kid-Linking-User-Guide) - Advanced shadow kid management
+- [Dashboard: Auto-Populating UI](Dashboard%3A-Auto-Populating-UI) - Dashboard helper usage
 
 ---
 

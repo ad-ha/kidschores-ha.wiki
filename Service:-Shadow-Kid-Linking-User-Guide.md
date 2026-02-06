@@ -668,8 +668,8 @@ This ensures data consistency and immediate UI updates.
 ## Related Documentation
 
 - [Parent Chore Capabilities](Parent-Chore-Capabilities) - Overview of parent chore features
-- [Access Control Overview](Access-Control:-Overview-&-Best-Practices) - Parent supervision workflows
-- [Dashboard Auto-Populating UI](Dashboard:-Auto-Populating-UI) - How shadow kids appear in dashboards
+- [Access Control Overview](Access-Control%3A-Overview-&-Best-Practices) - Parent supervision workflows
+- [Dashboard Auto-Populating UI](Dashboard%3A-Auto-Populating-UI) - How shadow kids appear in dashboards
 - [FAQ](<Frequently-Asked-Questions-(FAQ).md>) - General integration questions
 
 ---

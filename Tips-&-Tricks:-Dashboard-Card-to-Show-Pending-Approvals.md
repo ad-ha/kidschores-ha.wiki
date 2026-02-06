@@ -1,6 +1,6 @@
 Here is a card to show outstanding approvals.
 
-![image](https://github.com/user-attachments/assets/9833952b-21fe-4b70-8b5a-572e7d8dfece)
+![image](https%3A//github.com/user-attachments/assets/9833952b-21fe-4b70-8b5a-572e7d8dfece)
 
 ```
 type: grid

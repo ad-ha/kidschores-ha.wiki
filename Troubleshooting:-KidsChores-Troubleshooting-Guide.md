@@ -12,11 +12,11 @@ The following steps will guide you through diagnosing and reporting issues effec
 Before diving into troubleshooting, **review existing resources** to see if your issue is already documented or actively being worked on.  
 
 🔹 **Home Assistant Community Forum:**  
-- **Integration Thread:** [KidsChores Integration Discussion](https://community.home-assistant.io/t/kidschores-family-chore-management-integration)  
-- **Auto Populating Dashboard Thread:** (If you are using) [KidsChores Dashboard](https://community.home-assistant.io/t/introducing-the-kidschores-and-rewards-dashboard)  
+- **Integration Thread:** [KidsChores Integration Discussion](https%3A//community.home-assistant.io/t/kidschores-family-chore-management-integration)  
+- **Auto Populating Dashboard Thread:** (If you are using) [KidsChores Dashboard](https%3A//community.home-assistant.io/t/introducing-the-kidschores-and-rewards-dashboard)  
 
 🔹 **GitHub Repositories:**  
-- Read the latest **README** documentation for **[KidsChores](https://github.com/ad-ha/kidschores-ha)** and **[Dashboard](https://github.com/ccpk1/kidschores-ha-dashboard)**.  
+- Read the latest **README** documentation for **[KidsChores](https%3A//github.com/ad-ha/kidschores-ha)** and **[Dashboard](https%3A//github.com/ccpk1/kidschores-ha-dashboard)**.  
 - Check the **GitHub Issues** page of each for known problems or ongoing fixes.  
 
 📌 **If your issue is already listed,** avoid duplicate reports and consider adding more details or upvoting an issue instead of creating a new one.  
@@ -28,7 +28,7 @@ Before diving into troubleshooting, **review existing resources** to see if your
 - Go to **HACS → Integrations** and check for an update to **KidsChores**.  
 
 🔹 **Dashboard Update:**  
-- If you are using the auto-populating UI, check for updates in the [Dashboard Repository](https://github.com/ccpk1/kidschores-ha-dashboard).  
+- If you are using the auto-populating UI, check for updates in the [Dashboard Repository](https%3A//github.com/ccpk1/kidschores-ha-dashboard).  
 
 If you're running an outdated version, **update first** and see if your issue is resolved before proceeding.  
 
@@ -46,7 +46,7 @@ Before checking logs, enable **debug logging** for the integration:
 4. Perform the action that is failing so that the logs capture relevant details.  
 
 📸 **Example Screenshot:**  
-![image](https://github.com/user-attachments/assets/f11efc08-979a-4381-943c-038916e39278)
+![image](https%3A//github.com/user-attachments/assets/f11efc08-979a-4381-943c-038916e39278)
 
 ### 🔹 **Retrieve Logs from Home Assistant**  
 1. Go to **Settings → System → Logs**.  
@@ -81,7 +81,7 @@ As an example, you can manually test chore actions using Developer Tools:
 | **Confirm the claim was removed from Pending Approvals | 'sensor.global_kidschores_chore_pending_approvals' | This drives the approval buttons in the dashboard |
 
 📸 **Example Screenshot:**  
-![image](https://github.com/user-attachments/assets/f4af031a-3b3b-43d8-9efd-39f2f626f3ee)
+![image](https%3A//github.com/user-attachments/assets/f4af031a-3b3b-43d8-9efd-39f2f626f3ee)
 
 ---
 
@@ -104,7 +104,7 @@ This file contains all stored information, including **chore statuses, assignmen
 3. Open and review the file. Copy text and place in appropriate location.  
 
 📸 **Example Screenshot:**  
-![image](https://github.com/user-attachments/assets/490fe7e6-beca-4969-b639-2f5da520a341)
+![image](https%3A//github.com/user-attachments/assets/490fe7e6-beca-4969-b639-2f5da520a341)
 
 #### **2️⃣ Using the Samba Share Add-on**  
 1. Install **"Samba Share"** from **Settings → Add-ons → Add-on Store**.  

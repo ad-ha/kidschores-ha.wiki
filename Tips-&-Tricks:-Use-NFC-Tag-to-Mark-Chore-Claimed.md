@@ -112,7 +112,7 @@ actions:
     
 mode: single
 ```
-![image](https://github.com/user-attachments/assets/ff010aa4-f795-4f8f-9b05-841c9437b78c)
+![image](https%3A//github.com/user-attachments/assets/ff010aa4-f795-4f8f-9b05-841c9437b78c)
 
 # **🚀 Final Notes**
 - These automations are **customizable** for any chore.
