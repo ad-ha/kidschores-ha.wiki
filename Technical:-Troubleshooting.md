@@ -59,7 +59,9 @@ Before checking logs, enable **debug logging** for the integration:
 4. Perform the action that is failing so that the logs capture relevant details.
 
 📸 **Example Screenshot:**
-![image](https%3A//github.com/user-attachments/assets/f11efc08-979a-4381-943c-038916e39278)
+
+  <img width="450" height="200" alt="image" src="https://github.com/user-attachments/assets/fdf5debe-63bb-4647-8367-e6dafe294eba" />
+
 
 ### 🔹 **Retrieve Logs from Home Assistant**
 
@@ -118,6 +120,9 @@ The simplest way to get diagnostic information is through the integration's buil
 3. Click the **three dots (⋮)** menu.
 4. Select **Download diagnostics**.
 5. A JSON file will be downloaded containing **all your KidsChores data** in an organized format.
+
+  <img width="400" height="425" alt="image" src="https://github.com/user-attachments/assets/7db2a704-45db-49d6-94fc-3d5beb2abbc7" />
+
 
 This diagnostics file contains everything the integration stores, including:
 
