@@ -72,13 +72,13 @@ As an example, you can manually test chore actions using Developer Tools:
 
 | **Step** | **Action** | **Expected Outcome** |
 |----------|-----------|----------------------|
-| **Check initial status** | Look at `sensor.kc_kidname_chore_status_brush_teeth` | Should show `"pending"` |
-| **Claim the chore** | Press `button.kc_kidname_chore_claim_brush_teeth` | The state of the button will update to current time |
-| **Confirm the claim in the Chore Status | `sensor.kc_kidname_chore_status_brush_teeth` | Status should change to `"claimed"` |
-| **Confirm the claim in the Pending Approvals | 'sensor.kc_global_chore_pending_approvals' | This drives the approval buttons in the dashboard |
-| **Approve/Disapprove** | Press `button.kc_kidname_chore_approval_brush_teeth` or `button.kc_kidname_chore_disapproval_brush_teeth` 
-| **Confirm the approval in the Chore Status | `sensor.kc_kidname_chore_status_brush_teeth` | Status should change to `"approved"` or revert to `"pending"` |
-| **Confirm the claim was removed from Pending Approvals | 'sensor.kc_global_chore_pending_approvals' | This drives the approval buttons in the dashboard |
+| **Check initial status** | Look at `sensor.kidname_kidschores_chore_status_brush_teeth` | Should show `"pending"` |
+| **Claim the chore** | Press `button.kidname_kidschores_chore_claim_brush_teeth` | The state of the button will update to current time |
+| **Confirm the claim in the Chore Status | `sensor.kidname_kidschores_chore_status_brush_teeth` | Status should change to `"claimed"` |
+| **Confirm the claim in the Pending Approvals | 'sensor.global_kidschores_chore_pending_approvals' | This drives the approval buttons in the dashboard |
+| **Approve/Disapprove** | Press `button.kidname_kidschores_chore_approval_brush_teeth` or `button.kidname_kidschores_chore_disapproval_brush_teeth` 
+| **Confirm the approval in the Chore Status | `sensor.kidname_kidschores_chore_status_brush_teeth` | Status should change to `"approved"` or revert to `"pending"` |
+| **Confirm the claim was removed from Pending Approvals | 'sensor.global_kidschores_chore_pending_approvals' | This drives the approval buttons in the dashboard |
 
 📸 **Example Screenshot:**  
 ![image](https://github.com/user-attachments/assets/f4af031a-3b3b-43d8-9efd-39f2f626f3ee)
@@ -132,7 +132,7 @@ If you've gone through the troubleshooting steps and still have an issue, **incl
 
 ✔ **Describe the problem clearly** – What were you expecting vs. what actually happened?  
 ✔ **List any error messages** (from logs or UI).  
-✔ **Mention relevant entities** – e.g., `sensor.kc_payton_chore_status_make_bed`.  
+✔ **Mention relevant entities** – e.g., `sensor.payton_kidschores_chore_status_make_bed`.  
 ✔ **Explain any recent changes** – Did you update the integration? Modify a template?  
 ✔ **Include screenshots or copies of logs/data files** when possible.  
 

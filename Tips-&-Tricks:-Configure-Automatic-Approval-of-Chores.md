@@ -26,12 +26,12 @@ This automation ensures that any **claimed** chore that has not yet been approve
 This automation automatically approves **any chore** for the selected kid a few seconds after it is **`claimed`.** It dynamically detects all chore status sensors for the kid without needing to list them individually.
 
 **How It Works:**  
-- ✅ **Trigger:** Runs when **any chore sensor** (`sensor.kc_kidname_chore_status_*`) changes to `"claimed"` for at least 10 seconds.  
-- ✅ **Action:** Finds the matching approval button (`button.kc_kidname_chore_approval_*`) and **presses it automatically**.  
+- ✅ **Trigger:** Runs when **any chore sensor** (`sensor.kidname_kidschores_chore_status_*`) changes to `"claimed"` for at least 10 seconds.  
+- ✅ **Action:** Finds the matching approval button (`button.kidname_kidschores_chore_approval_*`) and **presses it automatically**.  
 - ✅ **Fully Dynamic:** Automatically handles **all chores** for the kid without needing a list of specific chores.  
 
 **Example Use Case:**  
-- When **`sensor.kc_kaden_chore_status_make_bed`** changes to `"claimed"`, the system **presses** **`button.kc_kaden_chore_approval_make_bed`** automatically.  
+- When **`sensor.kaden_kidschores_chore_status_make_bed`** changes to `"claimed"`, the system **presses** **`button.kaden_kidschores_chore_approval_make_bed`** automatically.  
 
 ---
 
@@ -40,14 +40,14 @@ This automation automatically approves **any chore** for the selected kid a few 
 This automation automatically approves **only specific chores** for the kid within a few seconds of the claim. Unlike the previous automation, this one targets a **specific list of chores**.
 
 **How It Works:**  
-- ✅ **Trigger:** Runs when **specific chore sensors** (`sensor.kc_kidname_chore_status_*`) reach the `"claimed"` state for at least 10 seconds.  
+- ✅ **Trigger:** Runs when **specific chore sensors** (`sensor.kidname_kidschores_chore_status_*`) reach the `"claimed"` state for at least 10 seconds.  
 - ✅ **Action:** Dynamically matches and **presses the corresponding approval button**.  
 - ✅ **Targeted Control:** Approves **only designated chores**, offering **more granular control**.  
 
 **Example Use Case:**  
 - Automatically approve only **`empty_dishwasher`** and **`put_laundry_away`** chores for Kaden.  
-  - `sensor.kc_kaden_chore_status_empty_dishwasher` → `button.kc_kaden_chore_approval_empty_dishwasher`  
-  - `sensor.kc_kaden_chore_status_put_laundry_away` → `button.kc_kaden_chore_approval_put_laundry_away`  
+  - `sensor.kaden_kidschores_chore_status_empty_dishwasher` → `button.kaden_kidschores_chore_approval_empty_dishwasher`  
+  - `sensor.kaden_kidschores_chore_status_put_laundry_away` → `button.kaden_kidschores_chore_approval_put_laundry_away`  
 
 ---
 
@@ -161,8 +161,8 @@ description: Automatically presses the correct approval button for claimed desig
 trigger:
   - platform: state
     entity_id:
-      - sensor.kc_kidname_chore_status_empty_dishwasher
-      - sensor.kc_kidname_chore_status_put_laundry_away
+      - sensor.kidname_kidschores_chore_status_empty_dishwasher
+      - sensor.kidname_kidschores_chore_status_put_laundry_away
     for:
       seconds: 10
 action:

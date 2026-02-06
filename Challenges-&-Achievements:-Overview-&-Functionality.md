@@ -15,7 +15,7 @@ The **Challenges & Achievements** in the system enhances motivation by rewarding
 ### **Entity Naming for Sensors**
 To ensure consistency and clarity, sensors follow this format:  
 - **Kid-Specific Achievements** → `sensor.kc_{kid_name}_achievement_status_{achievement_name}`  
-- **Overall Challenges** → `sensor.kc_challenge_status_{challenge_name}`  
+- **Overall Challenges** → `sensor.kidschores_challenge_status_{challenge_name}`  
 
 ---
 
@@ -25,7 +25,7 @@ To ensure consistency and clarity, sensors follow this format:
 - **State:** Tracks either a **percentage of completion** or the **number of completed chores**, depending on the achievement type.  
 - **Raw Progress Attribute:** Counts the exact number of chores **claimed or approved** toward the goal.  
 
-### **Overall Challenge Sensors (`sensor.kc_challenge_status_{challenge_name}`)**
+### **Overall Challenge Sensors (`sensor.kidschores_challenge_status_{challenge_name}`)**
 - **State:** Tracks progress toward the **overall goal** when multiple kids are involved.  
 - **Example:** If a challenge requires **50 chores per child in 30 days**, the sensor will track the total **number of chores completed and the percentage of progress** toward that goal.
 

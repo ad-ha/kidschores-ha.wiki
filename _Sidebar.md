@@ -1,32 +1,63 @@
-# 📖 KidsChores Wiki  
+# 📖 KidsChores Wiki
 
-**🏡 Getting Started**  
-- [Home](Home)  
-- [Installation & Setup](Installation-&-Setup)  
-- [FAQ](Frequently-Asked-Questions-(FAQ))  
+**🚀 Getting Started**
 
-**🧹 System Overviews & Examples** 
-- [Access Control Overview & Best Practices](Access-Control%3A-Overview-&-Best-Practices) 
-- [Chore Status & Recurrence](Chore-Status-and-Recurrence-Handling)  
-- [Shared Chores](Shared-Chore-Functionality)  
-- [Badges](Badges%3A-Overview-&-Examples)  
-- [Bonuses & Penalties](Bonuses-&-Penalties%3A-Overview-&-Examples)  
-- [Challenges & Achievements](Challenges-&-Achievements%3A-Overview-&-Functionality)  
-- [Sensors & Buttons](Sensors-&-Buttons)  
+- [Home](Home)
+- [Installation](Getting-Started:-Installation)
+- [Quick Start](Getting-Started:-Quick-Start)
+- [Quick Start Scenarios](Getting-Started:-Scenarios)
+- [Dashboard Generation](Getting-Started:-Dashboard-Generation)
+- [Backup & Restore](Getting-Started:-Backup-Restore)
 
-**💡 Tips & Tricks**  
-- [Dashboard Auto Populating UI](Dashboard%3A-Auto-Populating-UI)  
-- [Automatic Approval of Chores](Tips-&-Tricks%3A-Configure-Automatic-Approval-of-Chores)  
-- [Penalty for Overdue Chore](Tips-&-Tricks%3A-Apply-a-Penalty-for-Overdue-Chore)  
-- [Critical Overdue Alerts](Tips-&-Tricks%3A-Critical-Chore-Overdue-Alerts)  
-- [Show Pending Approvals](Tips-&-Tricks%3A-Dashboard-Card-to-Show-Pending-Approvals)  
-- [Use Calendar to set Due Date](Tips-&-Tricks%3A-Use-Calendar-Events-to-Set-Chore-Due-Dates)  
-- [Use NFC Tag to Claim Chore](Tips-&-Tricks%3A-Use-NFC-Tag-to-Mark-Chore-Claimed)  
+**⚙️ Configuration**
 
-**⚙️ Services & Automation**  
-- [Reset All Data](Service%3A-Reset-All-Data)  
-- [Reset Overdue Chores](Service%3A-Reset-Overdue-Chores)  
-- [Set Chore Due Dates](Service%3A-Set-Chore-Due-Dates)  
+- [Kids & Parents](Configuration:-Kids-Parents)
+- [Chores](Configuration:-Chores)
+- [Chores - Advanced](Configuration:-Chores-Advanced)
+- [Rewards](Configuration:-Rewards)
+- [Points System](Configuration:-Points)
+- [Badges - Cumulative](Configuration:-Badges-Cumulative)
+- [Badges - Periodic](Configuration:-Badges-Periodic)
+- [Notifications](Configuration:-Notifications)
 
-**🚨 Troubleshooting**  
-- [Troubleshooting KidsChores](Troubleshooting%3A-KidsChores-Troubleshooting-Guide)  
+**🔧 Services & Examples**
+
+- [Services Reference](Services:-Reference)
+- [NFC Tag Claiming](Examples:-NFC-Tags)
+- [Calendar Scheduling](Examples:-Calendar-Scheduling)
+- [Overdue Penalties](Examples:-Overdue-Penalties)
+
+**📖 Advanced Topics**
+
+- [Dashboard Integration](Advanced:-Dashboard)
+- [Badge Gamification](Advanced:-Badges-Overview)
+- [Badge Cumulative - Advanced](Advanced:-Badges-Cumulative)
+- [Badge Periodic - Advanced](Advanced:-Badges-Periodic)
+
+**📚 Technical Reference**
+
+- [Entities & States](Technical:-Entities-States)
+- [Chores - Entity Reference](Technical:-Chores)
+- [Badge Entities](Technical:-Badge-Entities)
+- [Configuration Detail](Technical:-Configuration)
+
+**👩‍🔧 Troubleshooting**
+
+- [Troubleshooting Guide](Technical:-Troubleshooting)
+
+---
+
+**📦 Legacy Documentation (v0.3.x and v0.4.x)**
+
+The following pages contain pre-v0.5.0 documentation and may be outdated:
+
+- [Old Installation & Setup](Installation-&-Setup)
+- [Access Control](Access-Control:-Overview-&-Best-Practices)
+- [Bonuses & Penalties](Bonuses-&-Penalties:-Overview-&-Examples)
+- [Challenges & Achievements](Challenges-&-Achievements:-Overview-&-Functionality)
+- [Old Dashboard Guide](Dashboard:-Auto-Populating-UI)
+- [FAQ](<Frequently-Asked-Questions-(FAQ)>)
+- [Troubleshooting](Troubleshooting:-KidsChores-Troubleshooting-Guide)
+
+> [!NOTE]
+> Legacy documentation is kept for reference but may not reflect current v0.5.0 functionality. Please use the updated guides above.
