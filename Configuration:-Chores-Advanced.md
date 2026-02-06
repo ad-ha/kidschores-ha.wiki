@@ -326,20 +326,6 @@ This guide covers advanced chore features that enable sophisticated scheduling a
 
 ---
 
-## Next Steps
-
-**Need More Depth on Reset Behaviors?**
-
-- [Chore Approval & Reset Reference](Chore-Approval-Reset-Reference): All 6 reset types explained
-- [Overdue Handling Types](Chore-Approval-Reset-Reference.md#overdue-handling): Behavior when past due date
-- [Pending Claim Actions](Chore-Approval-Reset-Reference.md#pending-claim-actions): What happens on reset
-
-**Ready to Implement?**
-
-- Review [Core Configuration Guide](Configuration%3A-Chores) if you need basics refresher
-- Test your schedule for a week before committing long-term
-- Use dashboard calendar view to visualize complex schedules
-
 **Questions?**
 
 - Check the [FAQ](FAQ) for common advanced feature questions
