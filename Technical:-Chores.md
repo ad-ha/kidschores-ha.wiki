@@ -64,24 +64,6 @@ button.kc_<kid>_<chore>_approve
 
 > [!IMPORTANT] > **Button entities are stateless triggers** - They do not maintain persistent state beyond the last press timestamp (managed by Home Assistant core). Chore state is tracked by the chore sensor (`sensor.kc_<kid>_<chore>`), not the button entities.
 
-### Bulk Action Buttons (v0.5.0+)
-
-**Batch Operations**:
-
-```yaml
-# Approve all claimed chores for a specific kid
-button.kc_<kid>_approve_all_claimed
-  attributes:
-    friendly_name: "Sarah - Approve All Claimed"
-    icon: "mdi:check-all"
-
-# Reset all chores for a kid (admin action)
-button.kc_<kid>_reset_all_chores
-  attributes:
-    friendly_name: "Sarah - Reset All Chores"
-    icon: "mdi:refresh"
-```
-
 ---
 
 ## Sensor Entities
