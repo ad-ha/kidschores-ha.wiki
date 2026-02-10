@@ -85,22 +85,24 @@ Notifications use a **smart tagging system** to prevent notification spam. When 
 
 ### How Tags Work
 
-Each notification is tagged with a unique identifier combining the entity type, entity ID, and kid ID:
+Each notification is tagged with a unique identifier combining the config entry ID, entity type, entity ID, and kid ID:
 
-| Notification Type   | Tag Pattern                                 | Example                               |
-| ------------------- | ------------------------------------------- | ------------------------------------- |
-| **Chore Approval**  | `kidschores-status-{chore_id}-{kid_id}`     | `kidschores-status-abc123-def456`     |
-| **Reward Approval** | `kidschores-rewards-{reward_id}-{kid_id}`   | `kidschores-rewards-xyz789-def456`    |
-| **Overdue Chores**  | `kidschores-overdue-{chore_id}-{kid_id}`    | `kidschores-overdue-abc123-def456`    |
-| **Due Soon Chores** | `kidschores-due_window-{chore_id}-{kid_id}` | `kidschores-due_window-abc123-def456` |
-| **System Alerts**   | `kidschores-system-{kid_id}`                | `kidschores-system-def456`            |
+**Multi-Instance Support**: The config entry ID is included as the first identifier to ensure notifications from different KidsChores integrations don't interfere with each other. Each identifier is truncated to 8 characters to stay within mobile notification tag limits.
+
+| Notification Type   | Tag Pattern                                          | Example                                    |
+| ------------------- | ---------------------------------------------------- | ------------------------------------------ |
+| **Chore Approval**  | `kidschores-status-{entry_id}-{chore_id}-{kid_id}`  | `kidschores-status-abc12345-def67890-ghi01234` |
+| **Reward Approval** | `kidschores-rewards-{entry_id}-{reward_id}-{kid_id}` | `kidschores-rewards-abc12345-xyz78901-ghi01234` |
+| **Overdue Chores**  | `kidschores-overdue-{entry_id}-{chore_id}-{kid_id}` | `kidschores-overdue-abc12345-def67890-ghi01234` |
+| **Due Soon Chores** | `kidschores-due_window-{entry_id}-{chore_id}-{kid_id}` | `kidschores-due_window-abc12345-def67890-ghi01234` |
+| **System Alerts**   | `kidschores-system-{entry_id}-{kid_id}`             | `kidschores-system-abc12345-ghi01234`      |
 
 ### Example: Multiple Chore Notifications
 
 When Zoë claims multiple chores, **each notification remains independent**:
 
-1. Zoë claims "Make Bed" (chore1) → Tag: `kidschores-status-chore1-zoe123`
-2. Zoë claims "Feed Dog" (chore2) → Tag: `kidschores-status-chore2-zoe123`
+1. Zoë claims "Make Bed" (chore1) → Tag: `kidschores-status-entry123-chore1ab-zoe12345`
+2. Zoë claims "Feed Dog" (chore2) → Tag: `kidschores-status-entry123-chore2cd-zoe12345`
 
 **Result**: Parents see **both notifications** because each chore has a unique tag.
 
