@@ -40,6 +40,7 @@
 - [Chores - Entity Reference](Technical%3A-Chores)
 - [Badge Entities](Technical%3A-Badge-Entities)
 - [Configuration Detail](Technical%3A-Configuration)
+- [Notifications](Technical%3A-Notifications)
 
 **👩‍🔧 Troubleshooting**
 

@@ -6,169 +6,143 @@ The KidsChores integration sends mobile notifications through Home Assistant's c
 
 ## Notification Events & Recipients
 
-The integration sends **16 different notification types** across 4 categories:
+The integration sends **21 different notification types** across 4 categories:
 
 ### Chore Notifications
 
-| Event                 | Trigger                          | Recipients    | Actionable                                      | Auto-Clear                              |
-| --------------------- | -------------------------------- | ------------- | ----------------------------------------------- | --------------------------------------- |
-| **Chore Claimed**     | Kid presses claim button         | Parents       | Yes - Approve/Disapprove/Remind                 | Yes - On approve/disapprove             |
-| **Chore Approved**    | Parent approves claimed chore    | Kid + Parents | No                                              | No                                      |
-| **Chore Disapproved** | Parent disapproves claimed chore | Kid + Parents | No                                              | Yes - Clears parent claim notifications |
-| **Chore Overdue**     | Chore past due date              | Kid + Parents | Kids: Claim Now / Parents: Complete/Skip/Remind | Yes - On claimed/approved               |
-| **Chore Due Soon**    | Chore due within reminder window | Kid           | Yes - Claim Now                                 | Yes - On claimed/approved               |
+| Event                 | Trigger                          | Recipients    | Example Text (Kid/Parent)                                                | Actionable                                      | Auto-Clear                              |
+| --------------------- | -------------------------------- | ------------- | ------------------------------------------------------------------------ | ----------------------------------------------- | --------------------------------------- |
+| **Chore Claimed**     | Kid presses claim button         | Parents       | "Sarah: Chore Claimed" / "Claimed Make Bed for review. Worth 10 points"  | Yes - Approve/Disapprove/Remind                 | Yes - On approve/disapprove             |
+| **Chore Approved**    | Parent approves claimed chore    | Kid           | "🎉 Chore Approved!" / "Make Bed approved! You earned 10 points"         | No                                              | Yes - Clears parent claim notifications |
+| **Chore Disapproved** | Parent disapproves claimed chore | Kid           | "↩️ Chore Returned" / "Make Bed needs more work."                        | No                                              | Yes - Clears parent claim notifications |
+| **Chore Overdue**     | Chore past due date              | Kid + Parents | Kid: "⏰ Chore Overdue" / Parent: "Sarah: Chore Overdue"                 | Kids: Claim Now / Parents: Complete/Skip/Remind | Yes - On claimed/approved               |
+| **Chore Now Due**     | Chore due window open (1h)       | Kid           | "🎯 Chore Now Due" / "Make Bed is now due! Complete within 1 hour(s)..." | Yes - Claim Now                                 | Yes - On claimed/approved/skip          |
+| **Chore Reminder**    | Chore due reminder (30m before)  | Kid           | "⏰ Chore Reminder" / "Make Bed is due in 30 minutes! Worth 10 points"   | Yes - Claim Now                                 | Yes - On claimed/approved/skip          |
+| **Chore Missed**      | Chore expires without completion | Kid + Parents | Kid: "😔 Chore Expired" / Parent: "Sarah: Chore Missed" / "expired..."   | No                                              | No                                      |
 
 > **Note**: Chore Claimed notifications use aggregation. When multiple chores are pending approval, parents see a consolidated notification showing the total count and most recent chore details.
 
+#### Understanding Due Date Notifications
+
+The integration provides **two types** of due-date notifications with distinct purposes:
+
+| Notification Type  | When It Fires                                                      | Purpose                                        | Per-Chore Toggle                | Auto-Clear Behavior           |
+| ------------------ | ------------------------------------------------------------------ | ---------------------------------------------- | ------------------------------- | ----------------------------- |
+| **Chore Now Due**  | When chore's due window opens (configurable per chore, default 1h) | Inform kid the chore window is now active      | "Notify When Due Window Starts" | Cleared when claimed/approved |
+| **Chore Reminder** | Before chore due time (configurable per chore, default 30m)        | Remind kid deadline is approaching             | "Notify at Due Reminder Time"   | Cleared when claimed/approved |
+| **Chore Overdue**  | After chore due time passes                                        | Alert kid AND parents that deadline was missed | "Notify When Overdue"           | Cleared when claimed/approved |
+
+**Example Timeline** (Chore due at 5:00 PM with default settings):
+
+- **4:00 PM** - "🎯 Chore Now Due" notification sent (due window opens, default 1h before)
+- **4:30 PM** - "⏰ Chore Reminder" notification sent (default 30m before deadline)
+- **5:00 PM** - If not claimed, "⏰ Chore Overdue" notification sent to kid AND parents
+
+> **Note**: The timing for "Chore Now Due" and "Chore Reminder" can be customized for each individual chore in the chore configuration. For example, you might set important chores to remind 1 hour before deadline, while routine chores only remind 15 minutes before.
+
+**Key Design Choice**: These are separate notification types (not just different text) because they serve different user needs:
+
+- **Chore Now Due**: "The work is available" signal
+- **Chore Reminder**: "Time is running out" urgency signal
+- **Chore Overdue**: "Deadline missed" alert requiring intervention
+
+**Per-Chore Control**: Each chore has independent toggles and timing controls in the config flow:
+
+- **Enable/Disable**: Toggle each notification type on or off
+- **Timing**: Configure when "Chore Now Due" window opens (default 1 hour before due time)
+- **Timing**: Configure when "Chore Reminder" is sent (default 30 minutes before due time)
+
+This allows you to silence "Chore Now Due" for routine chores while keeping "Chore Reminder" enabled, or adjust reminder timing based on chore importance.
+
 ### Reward Notifications
 
-| Event                  | Trigger                           | Recipients | Actionable                      | Auto-Clear                      |
-| ---------------------- | --------------------------------- | ---------- | ------------------------------- | ------------------------------- |
-| **Reward Claimed**     | Kid spends points on reward       | Parents    | Yes - Approve/Disapprove/Remind | Yes - On any approve/disapprove |
-| **Reward Approved**    | Parent approves reward redemption | Kid        | No                              | No                              |
-| **Reward Disapproved** | Parent disapproves reward claim   | Kid        | No                              | No                              |
+| Event                  | Trigger                           | Recipients | Example Text (Kid/Parent)                                                    | Actionable                      | Auto-Clear                              |
+| ---------------------- | --------------------------------- | ---------- | ---------------------------------------------------------------------------- | ------------------------------- | --------------------------------------- |
+| **Reward Claimed**     | Kid spends points on reward       | Parents    | "Sarah: Reward Claimed" / "Claimed Ice Cream Trip for approval. Cost: 50..." | Yes - Approve/Disapprove/Remind | On any approve/disapprove               |
+| **Reward Approved**    | Parent approves reward redemption | Kid        | "🎉 Reward Approved!" / "Ice Cream Trip approved!"                           | No                              | Yes - Clears parent claim notifications |
+| **Reward Disapproved** | Parent disapproves reward claim   | Kid        | "💭 Reward Request Returned" / "Ice Cream Trip wasn't approved this time."   | No                              | Yes - Clears parent claim notifications |
 
 ### Gamification Notifications
 
-| Event                     | Trigger                                  | Recipients    | Actionable | Auto-Clear |
-| ------------------------- | ---------------------------------------- | ------------- | ---------- | ---------- |
-| **Badge Earned**          | Kid completes badge requirements         | Kid + Parents | No         | No         |
-| **Penalty Applied**       | Parent deducts points via penalty button | Kid           | No         | No         |
-| **Bonus Applied**         | Parent awards points via bonus button    | Kid           | No         | No         |
-| **Achievement Completed** | Kid completes achievement milestones     | Kid + Parents | No         | No         |
-| **Challenge Completed**   | Kid finishes challenge goals             | Kid + Parents | No         | No         |
+| Event                   | Trigger                                  | Recipients    | Example Text (Kid/Parent)                                                       | Actionable | Auto-Clear |
+| ----------------------- | ---------------------------------------- | ------------- | ------------------------------------------------------------------------------- | ---------- | ---------- |
+| **Badge Earned**        | Kid completes badge requirements         | Kid + Parents | Kid: "🥇 Badge Earned!" / Parent: "Sarah: Badge Earned" / "Earned Morning Star" | No         | No         |
+| **Penalty Applied**     | Parent deducts points via penalty button | Kid           | "⚠️ Points Deducted" / "Lost 5 points. Parent note: {reason}"                   | No         | No         |
+| **Bonus Applied**       | Parent awards points via bonus button    | Kid           | "⭐ Bonus Points!" / "Earned 10 points! Parent note: {reason}"                  | No         | No         |
+| **Achievement Earned**  | Kid completes achievement milestones     | Kid + Parents | Kid: "🏆 Achievement Earned!" / Parent: "Sarah: Achievement Earned"             | No         | No         |
+| **Challenge Completed** | Kid finishes challenge goals             | Kid + Parents | Kid: "🏁 Challenge Complete!" / Parent: "Sarah: Challenge Complete"             | No         | No         |
 
 ### Reminder Notifications
 
-| Event                        | Trigger                                  | Recipients | Actionable                      | Auto-Clear                      |
-| ---------------------------- | ---------------------------------------- | ---------- | ------------------------------- | ------------------------------- |
-| **Chore Reminder (30 min)**  | Parent presses "Remind in 30 min" button | Parents    | Yes - Approve/Disapprove/Remind | Yes - On any approve/disapprove |
-| **Reward Reminder (30 min)** | Parent presses "Remind in 30 min" button | Parents    | Yes - Approve/Disapprove/Remind | Yes - On any approve/disapprove |
+| Event                        | Trigger                                  | Recipients | Example Text                                                              | Actionable                      | Auto-Clear                      |
+| ---------------------------- | ---------------------------------------- | ---------- | ------------------------------------------------------------------------- | ------------------------------- | ------------------------------- |
+| **Chore Reminder (30 min)**  | Parent presses "Remind in 30 min" button | Parents    | "⏰ Reminder" / "Sarah: Claimed Make Bed for review. Worth 10 points"     | Yes - Approve/Disapprove/Remind | Yes - On any approve/disapprove |
+| **Reward Reminder (30 min)** | Parent presses "Remind in 30 min" button | Parents    | "⏰ Reminder" / "Sarah: Claimed Ice Cream Trip for approval. Cost: 50..." | Yes - Approve/Disapprove/Remind | Yes - On any approve/disapprove |
 
 ---
 
 ## Actionable Notifications
 
-Notifications marked as **Actionable** include buttons that parents can press directly from the notification:
+Notifications marked as **Actionable** include buttons that parents (or kids) can press directly from the notification. The integration supports **6 action buttons**:
 
-- **Approve** - Marks chore/reward as approved and awards/deducts points
-- **Disapprove** - Rejects the claim and resets the chore or refunds points
-- **Complete** - Directly approves an overdue chore for a kid (no claim step needed)
-- **Skip** - Resets an overdue chore to pending and reschedules to next due date
-- **Remind in 30 min** - Schedules a follow-up reminder notification
+### Parent Action Buttons
 
-These action buttons allow parents to manage approvals and overdue chores without opening Home Assistant.
+- **✅ Approve** - Marks chore/reward as approved and awards/deducts points
+- **↩️ Needs Work** - Rejects the claim and resets the chore or refunds points
+- **✅ Complete** - Directly approves an overdue chore for a kid (no claim step needed)
+- **⏭️ Skip** - Resets an overdue chore to pending and reschedules to next due date
+- **⏰ Remind in 30 min** - Schedules a follow-up reminder notification
 
-### Overdue & Due-Soon Notifications
+### Kid Action Buttons
 
-**Overdue** notifications for **kids** include a **"Claim Now"** action button, allowing kids to claim the chore directly from the notification.
+- **✋ I Did It!** - Allows kid to claim an overdue chore directly from notification
+
+These action buttons allow parents to manage approvals and overdue chores without opening Home Assistant, and kids can quickly claim chores when reminded.
+
+### Overdue & Due Date Notifications
+
+#### Overdue Notifications (Past Deadline)
+
+**Overdue** notifications for **kids** include a **"✋ I Did It!"** action button, allowing kids to claim the chore directly from the notification.
 
 **Overdue** notifications for **parents** include **three action buttons**:
 
-- **Complete** - Directly claims and approves the chore for that kid, awarding points.
+- **✅ Complete** - Directly claims and approves the chore for that kid, awarding points.
   - For INDEPENDENT chores: Only approves for that kid
-  - For SHARED chores: Only approves for that kid, remaining shared logic and requiremens for other still in effect.
-- **Skip** - Reschedules then overdue chore to the next due date, no points or completions awarded
+  - For SHARED chores: Only approves for that kid, remaining shared logic and requirements for others still in effect.
+- **⏭️ Skip** - Reschedules the overdue chore to the next due date, no points or completions awarded
   - For INDEPENDENT chores: Only resets/reschedules for that specific kid
   - For SHARED chores: Resets state for all assigned kids and reschedules chore-level
-- **Remind** - Schedules a follow-up reminder notification in 30 minutes
+- **⏰ Remind in 30 min** - Schedules a follow-up reminder notification
 
 **Why Complete instead of Approve?** Parents can mark overdue chores complete directly from the notification, streamlining the workflow when kids forget to claim chores. The kid still receives approval notification and points.
 
-**Due-Soon** notifications are informational only for both kids and parents.
+#### Chore Now Due & Chore Reminder (Before Deadline)
+
+**Chore Now Due** (when due window opens, typically 1 hour before deadline) and **Chore Reminder** (30 minutes before deadline) notifications for kids include a **"✋ I Did It!"** action button for quick claiming.
+
+These notifications are automatically cleared when the kid claims the chore or when a parent approves it.
+
+#### Chore Missed Notifications
+
+> **Architectural Note**: The current implementation sends "Chore Missed" notifications using the `chore_missed_kid` translation key to **both kids and parents**. This means parents receive kid-focused text ("😔 Chore Expired") instead of parent-appropriate text. A future update will:
+>
+> - Add `chore_missed_parent` translation key with parent-appropriate text
+> - Add per-chore toggle "Notify on Missed" (currently no toggle exists)
+> - Track in [architectural decisions](https://github.com/ad-ha/kidschores-ha/blob/main/docs/ARCHITECTURE.md)
 
 ---
 
-## Notification Replacement System (Smart Tags)
+## Notification Management
 
-Notifications use a **smart tagging system** to prevent notification spam. When a new notification is sent with the same tag, it **replaces** the previous notification instead of stacking.
+The integration includes advanced notification management features:
 
-### How Tags Work
+- **Smart Tagging**: Prevents notification spam by replacing old notifications with updates
+- **Auto-Clearing**: Automatically removes stale notifications when actions are taken
+- **Aggregation**: Consolidates multiple pending chores into single parent notifications
+- **Multi-Parent Support**: Clears notifications from all parent devices when any parent takes action
 
-Each notification is tagged with a unique identifier combining the config entry ID, entity type, entity ID, and kid ID:
-
-**Multi-Instance Support**: The config entry ID is included as the first identifier to ensure notifications from different KidsChores integrations don't interfere with each other. Each identifier is truncated to 8 characters to stay within mobile notification tag limits.
-
-| Notification Type   | Tag Pattern                                          | Example                                    |
-| ------------------- | ---------------------------------------------------- | ------------------------------------------ |
-| **Chore Approval**  | `kidschores-status-{entry_id}-{chore_id}-{kid_id}`  | `kidschores-status-abc12345-def67890-ghi01234` |
-| **Reward Approval** | `kidschores-rewards-{entry_id}-{reward_id}-{kid_id}` | `kidschores-rewards-abc12345-xyz78901-ghi01234` |
-| **Overdue Chores**  | `kidschores-overdue-{entry_id}-{chore_id}-{kid_id}` | `kidschores-overdue-abc12345-def67890-ghi01234` |
-| **Due Soon Chores** | `kidschores-due_window-{entry_id}-{chore_id}-{kid_id}` | `kidschores-due_window-abc12345-def67890-ghi01234` |
-| **System Alerts**   | `kidschores-system-{entry_id}-{kid_id}`             | `kidschores-system-abc12345-ghi01234`      |
-
-### Example: Multiple Chore Notifications
-
-When Zoë claims multiple chores, **each notification remains independent**:
-
-1. Zoë claims "Make Bed" (chore1) → Tag: `kidschores-status-entry123-chore1ab-zoe12345`
-2. Zoë claims "Feed Dog" (chore2) → Tag: `kidschores-status-entry123-chore2cd-zoe12345`
-
-**Result**: Parents see **both notifications** because each chore has a unique tag.
-
-### Reminder Notifications
-
-When parents press "Remind in 30 min":
-
-- A new notification is scheduled with the **same tag** as the original chore
-- After 30 minutes, the reminder **replaces** only that specific chore's notification
-- Other chore notifications remain untouched
-
-### Automatic Notification Clearing
-
-The integration automatically clears certain notifications from mobile devices to prevent stale action buttons and notification spam.
-
-**Approval/Disapproval Clearing** (Multi-Parent Support):
-
-- When **any parent** approves or disapproves a chore/reward (via **notification button OR dashboard**), the integration sends a `clear_notification` message to **all parent devices**
-- This removes the original "Chore/Reward Claimed" notification with action buttons from all parents
-- **Example**: Kid claims chore → Both parents notified → Parent 1 approves via notification button → Notification cleared from both parent devices
-- **Why**: Prevents Parent 2 from seeing stale action buttons for already-processed claims
-
-**Claim/Approval Path** (Due Soon notifications):
-
-- When a kid **claims** a "Chore Due Soon" notification, it's automatically replaced by "Chore Claimed" sent to parents
-- When a chore is **approved**, the "Chore Claimed" notification is cleared from all parent devices
-
-**Which Notifications Are Auto-Cleared**:
-
-- ✅ **Chore Claimed** - Cleared when any parent approves/disapproves (any path)
-- ✅ **Reward Claimed** - Cleared when any parent approves/disapproves (any path)
-- ✅ **Chore Overdue (Kids)** - Cleared when kid claims chore OR parent approves
-- ✅ **Chore Due Soon (Kids)** - Cleared when kid claims chore OR parent approves
-- ✅ **Chore/Reward Reminder (30 min)** - Cleared when any parent approves/disapproves
-- ✅ **Chore Disapproved** - Auto-clears original parent claim notifications
-- ❌ **All other notifications** - Remain until dismissed by user
-
-### Enhanced Auto-Clearing for Kids (v0.5.0+)
-
-The notification system now provides **comprehensive auto-clearing for kid notifications**:
-
-**Chore State Transitions**:
-
-- When a kid **claims** an overdue chore → Overdue notification is cleared from their device
-- When a kid **claims** a due-soon chore → Due-soon notification is cleared from their device
-- When a parent **approves** any chore → Both overdue AND due-soon notifications cleared from kid's device
-- When a parent **disapproves** a chore → Kid receives disapproval notification, parent claim notifications are cleared
-
-**Why This Matters**: Kids no longer see stale "Chore Overdue" or "Claim Now" notifications after they've taken action. This prevents confusion and duplicate claims.
-
-### Approval Aggregation (Chores Only)
-
-When a kid has **multiple pending chores** waiting for approval, the integration uses **smart aggregation** to reduce notification clutter for parents:
-
-**How It Works**:
-
-1. Kid claims multiple chores → Each claim generates individual notifications to parents
-2. Parent approves one chore → Old notification is **cleared** and **replaced** with an updated aggregated notification:
-   - Shows: "[Kid] has **N pending** chores. Latest: [Chore Name] (X points)"
-   - Includes: Action buttons for the **most recent** pending chore
-3. Parent continues approving → Notification updates with new count and latest chore details
-4. Last chore approved → No replacement notification sent (all approvals complete)
-
-**Rewards**: Do **not** use aggregation. Each reward approval sends independent notifications and clears the original claim notification.
-
-**Why This Matters**: Parents with multiple kids/chores see consolidated status updates instead of a growing list of individual notifications.
+For detailed information about notification tagging, auto-clearing behavior, and aggregation logic, see **[Technical: Notifications](Technical:-Notifications)**.
 
 ---
 
@@ -199,30 +173,27 @@ This allows you to silence reminders for routine chores while keeping them for i
 
 ---
 
-## Language & Translation System
+## Language Selection
 
-Notifications are sent in **each recipient's preferred language**, not the system language. The integration uses a custom translation architecture that supports:
+Notifications are sent in **each recipient's preferred language**, not the system language.
 
-- **Per-kid dashboard language** - Each kid can have their own language preference
-- **Per-parent language** - Each parent can have their own language preference
-- **Automatic fallback** - If a translation is missing, English is used
+### Setting Language Preferences
 
-### How Language Selection Works
-
-The integration maintains separate translation files for each language:
-
-- `translations_custom/en_notifications.json` - English notification templates
-- `translations_custom/es_notifications.json` - Spanish notification templates
-- `translations_custom/nl_notifications.json` - Dutch notification templates
-- _(Additional languages supported)_
+1. Go to **Integration → Configure → Manage Kid/Parent**
+2. Edit kid or parent profile
+3. Set **Language** preference
+4. Save changes
 
 **Key Features**:
 
-- Parents and kids can use **different languages** - a Spanish-speaking parent can approve chores for an English-speaking kid
-- Notification content (title, message, action buttons) are all translated
-- Translation sensor entities (`sensor.kc_ui_dashboard_lang_{code}`) provide localized strings
+- **Per-kid language** - Each kid can have their own language preference
+- **Per-parent language** - Each parent can have their own language preference
+- **Mixed households** - Parents and kids can use different languages (e.g., Spanish-speaking parent, English-speaking kid)
+- **14 languages supported** - Including English, Spanish, Dutch, French, German, Italian, and more
+- **Automatic fallback** - If a translation is missing, English is used
+- **Everything translated** - Notification titles, messages, and action button labels are all localized
 
-For complete details on the translation architecture, see [ARCHITECTURE.md - Translation Architecture](https%3A//github.com/ad-ha/kidschores-ha/blob/main/docs/ARCHITECTURE.md#translation-architecture).
+For technical details about the translation architecture, see **[Technical: Notifications](Technical:-Notifications)**.
 
 ---
 
@@ -287,10 +258,9 @@ Test notifications by:
 
 ## Technical Reference
 
-- **Implementation**: [`managers/notification_manager.py`](https%3A//github.com/ad-ha/kidschores-ha/blob/main/custom_components/kidschores/managers/notification_manager.py)
-- **Action Handler**: [`notification_action_handler.py`](https%3A//github.com/ad-ha/kidschores-ha/blob/main/custom_components/kidschores/notification_action_handler.py)
-- **Translation System**: See [ARCHITECTURE.md - Translation Architecture](https%3A//github.com/ad-ha/kidschores-ha/blob/main/docs/ARCHITECTURE.md#translation-architecture)
-- **All 17 Events Documented**: See [NOTIFICATION_REFACTOR_IN-PROCESS.md](https%3A//github.com/ad-ha/kidschores-ha/blob/main/docs/in-process/NOTIFICATION_REFACTOR_IN-PROCESS.md#notification-event-reference)
+For developers and advanced users, see:
+
+- **[Technical: Notifications](Technical:-Notifications)** - Notification system architecture, smart tagging, auto-clearing, aggregation, translation system, and implementation details
 
 ---
 
