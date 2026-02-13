@@ -38,7 +38,7 @@
 **📚 Technical Reference**
 
 - [Entities & States](Technical%3A-Entities-States)
-- [Chores - Entity Reference](Technical%3A-Chores)
+- [Chores](Technical%3A-Chores)
 - [Badge Entities](Technical%3A-Badge-Entities)
 - [Configuration Detail](Technical%3A-Configuration)
 - [Notifications](Technical%3A-Notifications)
@@ -46,20 +46,3 @@
 **👩‍🔧 Troubleshooting**
 
 - [Troubleshooting Guide](Technical%3A-Troubleshooting)
-
----
-
-**📦 Legacy Documentation (v0.3.x and v0.4.x)**
-
-The following pages contain pre-v0.5.0 documentation and may be outdated:
-
-- [Old Installation & Setup](Installation-&-Setup)
-- [Access Control](Access-Control%3A-Overview-&-Best-Practices)
-- [Bonuses & Penalties](Bonuses-&-Penalties%3A-Overview-&-Examples)
-- [Challenges & Achievements](Challenges-&-Achievements%3A-Overview-&-Functionality)
-- [Old Dashboard Guide](Dashboard%3A-Auto-Populating-UI)
-- [FAQ](<Frequently-Asked-Questions-(FAQ)>)
-- [Troubleshooting](Troubleshooting%3A-KidsChores-Troubleshooting-Guide)
-
-> [!NOTE]
-> Legacy documentation is kept for reference but may not reflect current v0.5.0 functionality. Please use the updated guides above.

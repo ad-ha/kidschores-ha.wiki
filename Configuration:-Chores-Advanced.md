@@ -1,332 +1,295 @@
 # Chore Advanced Features
 
-**Target Audience**: Power Users
-**Prerequisites**: Understanding of [Core Configuration](Configuration%3A-Chores)
-**Covers**: Per-kid customization, daily multi-times, custom scheduling
+**Prerequisites**: Familiarity with [Chore Configuration Guide](Configuration%3A-Chores)
+
+> [!NOTE]
+> This guide is for complex household workflows: per-kid schedules, multi-times-per-day chores, strict claim windows, and turn-based rotation.
 
 ---
 
-## Overview
+## Who This Is For
 
-This guide covers advanced features for users who need per-kid customization, multiple daily completions, or non-standard scheduling patterns.
+Use this page if you need one or more of these:
 
-**When You Need This Guide**:
+- Different schedules per Kid for the same Chore
+- More than one completion window per day
+- Recurrence based on completion timing
+- Strict “not yet claimable” windows
+- Rotation with fairness and optional steal behavior
 
-- Different kids need different schedules (Alice Mon-Wed, Bob Thu-Sun)
-- Chores happen multiple times per day (breakfast/lunch/dinner dishes)
-- Non-standard recurrence (every 3 days, every 4 hours)
-
-**When You Don't Need This**:
-
-- All kids do chores the same way → Use basic configuration
-- Standard daily/weekly/monthly scheduling → Use [Core Configuration Guide](Configuration%3A-Chores)
-
-> [!IMPORTANT] > **Per-Kid Schedule Helper**: The per-kid customization form appears automatically when you create an INDEPENDENT chore with **2 or more kids** assigned. Single-kid INDEPENDENT chores use the main form (data is stored the same way internally).
-
-**Related Documentation**:
-
-- [Chore Configuration Guide](Configuration%3A-Chores) - Basic setup
+If you just need standard daily/weekly chores, use [Chore Configuration Guide](Configuration%3A-Chores).
 
 ---
 
-## Custom Recurrence & Hourly Intervals
+## How To Read This Page
 
-For non-standard scheduling patterns that don't fit Daily/Weekly/Monthly/Yearly.
+Advanced configuration is easiest when done in this order:
 
-### Custom Recurrence
-
-Schedule based on custom intervals (every 3 days, every 2 weeks, every 90 days).
-
-**Two Types**:
-
-1. **Custom (calendar-based)**: Recurs at fixed intervals regardless of completion
-
-   - Example: Every Tuesday, every 2 weeks on Sunday
-
-2. **Custom from completion**: Next recurrence calculated from completion date
-   - Example: Oil change 90 days after last change, replace toothbrush 3 months after replacement
-
-**Configuration**:
-
-- Set **Frequency** to `Custom` or `Custom from completion date`
-- Set **Custom Interval**: Number (e.g., 3, 10, 90)
-- Set **Custom Interval Unit**: hours, days, weeks, months
-
-**Example: Toothbrush Replacement**
-
-```yaml
-Chore: "Replace Toothbrush"
-Frequency: Custom from completion date
-Interval: 90
-Unit: days
-
-Result:
-  - Completed Jan 15 → Next due April 15 (90 days later)
-  - Tracks from actual completion, not fixed calendar dates
-```
-
-### Hourly Intervals
-
-Very frequent tasks using hours as the interval unit (every 2 hours, every 4 hours).
-
-**Use Cases** (short-term only):
-
-- New pet monitoring (check every 2 hours)
-- Temporary medication (every 4 hours for 3 days)
-- Intensive plant care during germination
-
-**Configuration**:
-
-- Set **Approval Reset** to `At Due Date *` or `Upon Completion` if less than 24 hours `At Midnight` doesn't work
-- Set **Frequency** to `Custom`
-- Set **Interval Unit** to `hours`
-- Set interval (e.g., 2, 4, 6)
-
-**Example: Pet Monitoring**
-
-```yaml
-Chore: "Check Puppy"
-Frequency: Custom
-Interval: 2
-Unit: hours
-Due Date: 8:00 AM
-
-Result:
-  - Repeats every 2 hours: 8am, 10am, 12pm, 2pm, 4pm, 6pm, 8pm
-  - Crosses midnight boundary (not reset at midnight)
-  - Use for 1-2 weeks max, then switch to Daily
-```
-
-### Tips
-
-- **Use standard frequencies when possible**: Simpler to understand
-- **Custom from completion**: Best for maintenance tasks where interval matters
-- **Hourly = short-term only**: Exhausting for long periods, use 1-2 weeks max
-- **Lower points for hourly**: Frequent = less points each (2 points vs 20 points)
+1. Build the advanced schedule
+2. Configure claim timing and reminders
+3. Configure approval boundary behavior
+4. Apply rotation and overdue strategy
 
 ---
 
-## Daily Multi-Times
+## 1) Advanced Scheduling
 
-Schedule chores multiple times per day with specific time slots (breakfast dishes at 7am, lunch at 12pm, dinner at 6pm).
+### Daily Multi (multiple completions per day)
 
-**Works With**: All completion modes (INDEPENDENT, SHARED_ALL, SHARED_FIRST)
+Use **Daily (Multiple times per day)** when one Chore should appear at multiple time slots.
 
-### Two Configuration Forms
+- Time format: `HH:MM|HH:MM|HH:MM`
+- Each slot is a separate completion opportunity
+- Use realistic slot counts to avoid overload
 
-**Simple Form** (SHARED or single-kid INDEPENDENT):
+> [!IMPORTANT]
+> Daily Multi has compatibility validation. If a combination is not allowed, the flow blocks save with a clear error.
 
-- Single text input: "Daily Times"
-- Format: `07:00|12:00|18:00` (pipe-separated, 24-hour)
-- All assigned kids use same times
-- Min 2 times, max 6 times per day
+### Where Daily Multi times are entered
 
-**Per-Kid Helper** (INDEPENDENT with 2+ kids):
+- Shared modes or single-kid independent: one shared `daily_multi_times` field in helper step
+- Independent with multiple Kids: per-kid daily times fields in the per-kid helper
 
-- Each kid gets own `daily_multi_times_KidName` field
-- Format: Same pipe-separated (e.g., `08:00|17:00`)
-- Different kids can have different time slots
-- Also includes per-kid applicable days and due dates
+### Custom interval recurrence
 
-### Configuration Steps
+Use **Custom** for interval-based recurrence from schedule boundaries.
 
-1. Create chore (any completion mode)
-2. Set **Frequency** to `Daily - Multiple times per day`
-3. Set **Due Date** (required - defines timing reference)
-4. Submit → Daily times form appears:
-   - **SHARED or 1 kid**: Enter times like `07:00|12:00|18:00`
-   - **INDEPENDENT 2+ kids**: Enter times per kid in per-kid helper
+Examples:
 
-### Example: Pet Feeding
+- Every 3 days
+- Every 2 weeks
+- Every 6 hours (short-term workflows)
 
-```yaml
-Chore: "Feed Dog"
-Frequency: Daily Multi
-Due Date: 8:00 AM
-Points: 5 per feeding
+### Custom from completion
 
-Times Entered: 08:00|18:00
+Use **Custom from completion** when next due time should be calculated from when the Chore was actually completed.
 
-Result:
-  - 8:00 AM: "Feed Dog" available (morning)
-  - 6:00 PM: "Feed Dog" available (evening)
-  - Each feeding = separate claim/approval
-  - Kids earn 5 points per completed feeding
-```
+Best for maintenance-style chores where interval-after-completion matters.
 
-### Requirements & Constraints
+This is different from approval reset timing. Treat them as two independent controls:
 
-- ✅ Due date must be set
-- ✅ Approval reset must be "At Due Date" or "Upon Completion" (not "At Midnight")
-- ✅ Min 2 times, max 6 times per day
-- ✅ Pipe-separated format: `HH:MM|HH:MM|HH:MM`
-- ✅ Works with all completion modes (INDEPENDENT, SHARED_ALL, SHARED_FIRST)
-- ⚠️ Each time slot creates a separate completion opportunity
+- **Approval reset type** (including **Upon completion**) controls **when approved returns to pending**.
+- **Frequency** (`Custom interval` vs `Custom from completion`) controls **what timestamp recurrence uses for the next due date**.
 
-### Tips
+Clear behavior examples:
 
-- **Timing**: Space slots 2+ hours apart, align with routines (meals, wake/sleep)
-- **Points**: Lower per occurrence (3 times × 5 pts = 15 pts/day total)
-- **Slots**: Use 2-3 times/day max (not overwhelming)
+- **Upon completion + Custom interval**: resets to pending immediately, then next due date still follows normal due-date-based recurrence scheduling.
+- **Upon completion + Custom from completion**: resets to pending immediately, and next due date is anchored to completion timestamp.
+
+You can use either behavior alone, or combine both when needed.
+
+> [!TIP]
+> Hour-based recurrence is powerful but can create alert fatigue. Keep it intentional.
 
 ---
 
-## Per-Kid Schedule Helper
+## 2) Per-Kid Helper (Independent + Multiple Kids)
 
-Dynamic configuration form for INDEPENDENT chores with 2+ kids that lets you customize applicable days, daily multi times, and due dates per kid.
+When completion criteria is **Independent** and multiple Kids are assigned, the flow can open per-kid helper fields.
 
-**When It Appears**: Automatically after submitting an INDEPENDENT chore with 2+ kids assigned
+Per-kid fields may include:
 
-**Why Not for Single Kid?**: Single-kid INDEPENDENT uses main chore form fields (stored identically internally, just simpler UI)
+- Applicable days per Kid
+- Daily Multi times per Kid
+- Due date per Kid
+- Clear due date per Kid
 
-> [!NOTE] > **Platform Limitations**: Some of these advanced features involve complex dynamic form generation that goes beyond Home Assistant's standard config flow architecture. As a result, some per-kid helper sections cannot be fully translated—the platform requires static translation keys, but kid-specific field names are generated dynamically. Main instructions and labels are translatable, but individual per-kid field sections display in English only.
+Use this to run one shared Chore definition with individualized schedules.
 
-### Helper Structure
+### Common use cases
 
-#### 1. Template Values (Top)
-
-Shows defaults from main form:
-
-```
-Kids: Dad, Kid3
-Template days: Friday
-```
-
-Kids use these values unless you customize individually.
-
-#### 2. Apply Template Shortcuts
-
-- **Apply template days to all kids**: Copies chore-level days to everyone
-
-#### 3. Per-Kid Sections (Bottom)
-
-Each kid gets:
-
-- **applicable_days_KidName**: Expandable day selector (shows chips for selected days)
-- **daily_multi_times_KidName**: Pipe-separated times (if Daily Multi selected)
-- **due_date_KidName**: Date/time picker with AM/PM
-- **clear_due_date_KidName**: Toggle to remove per-kid due date
+- Split-week routines (Kid A early week, Kid B late week)
+- Different school-night/weekend schedules
+- Different Daily Multi slot times by Kid age/routine
 
 ---
 
-## Per-Kid Applicable Days
+## 3) Claim Timing, Locking, and Reminders
 
-Customize which days of the week each kid can complete a chore (Alice Mon-Wed, Bob Thu-Sun).
+### Due window offset
 
-**Requires**: INDEPENDENT with 2+ kids (uses per-kid helper form)
+`chore_due_window_offset` controls when a Chore transitions into the due window before due date.
 
-**Default Behavior**: Blank = all days (recommended unless you need restrictions)
+Format accepts duration strings like:
 
-> [!NOTE] > **Platform Limitations**: Some of these advanced features involve complex dynamic form generation that goes beyond Home Assistant's standard config flow architecture. As a result, some per-kid helper sections cannot be fully translated—the platform requires static translation keys, but kid-specific field names are generated dynamically. Main instructions and labels are translatable, but individual per-kid field sections display in English only.
+- `30` (minutes)
+- `1d 6h 30m`
+- `0` (disable)
 
-### How to Configure
+If disabled (`0`), the chore stays in normal pending-style availability until other timing rules apply.
+Due window is an optional refinement layer, not a requirement.
 
-1. Create INDEPENDENT chore with 2+ kids
-2. Submit chore → Per-kid helper appears
-3. For each kid, click `applicable_days_KidName` to expand day selector
-4. Select specific days (or leave blank for all days)
-5. Submit helper
+### Lock claim until due window opens
 
-### Example: Split Week Schedule
+`chore_claim_lock_until_window` prevents kids from claiming before the due window starts.
 
-```yaml
-Chore: "Feed Pets"
-Completion: Independent
-Frequency: Daily
-Assigned: Alice, Bob
+When this lock is active, a Kid can see **Waiting (Due Window Not Open)**.
 
-Per-Kid Days (in helper):
-  - Alice: Mon, Tue, Wed
-  - Bob: Thu, Fri, Sat, Sun
+## 4) Approval Cycle Controls
 
-Result:
-  - Alice sees "Feed Pets" Mon-Wed only
-  - Bob sees "Feed Pets" Thu-Sun only
-  - Coverage all week, no overlap
-```
+Think in three lanes:
 
-### Tips
+- Trigger lane: `approval_reset_type`
+- Pending-claim lane: `approval_reset_pending_claim_action`
+- Overdue lane: `overdue_handling_type`
 
-- **Leave blank unless needed**: Blank = all days (maximum flexibility)
-- **Use for rotations**: Split week, alternating schedules, activity conflicts
-- **Verify in calendar**: Visual check that schedule works as expected
-- **Communicate clearly**: Kids need to know their assigned days
+### Approval reset type
+
+Controls when the approval boundary fires:
+
+- Once per day
+- Multiple times per day
+- At due date (single or multi)
+- Upon completion
+- Manual reset only
+
+In plain terms: after a chore is approved, this setting controls when it becomes pending/claimable again.
+
+Important: `Upon completion` changes reset timing only. It does not change recurrence anchor math by itself.
+
+### Pending claim action
+
+Controls what happens to unapproved claims at the boundary:
+
+- `hold_pending`
+- `clear_pending`
+- `auto_approve_pending`
+
+### Auto approve
+
+`auto_approve` can reduce parent overhead for trusted chores.
+
+Use carefully when accountability or review is still important.
+
+---
+
+## 5) Visibility and Notification Controls
+
+These controls are part of advanced tuning and are easy to miss if you only use defaults.
+
+### Chore notifications (`chore_notifications`)
+
+Choose which workflow moments generate notifications. Available notification moments include:
+
+- claim
+- approval
+- disapproval
+- overdue
+- due-window start
+- due reminder
+
+Use this to reduce noise while preserving high-value alerts.
+
+### Due reminder offset (`chore_due_reminder_offset`)
+
+Controls when due reminder notifications fire before due date.
+
+- Uses duration format like `30m`, `1h 20m`, `1d 2h`
+- Works with notification selections for due reminders
+
+### Show on calendar (`show_on_calendar`)
+
+Controls whether the Chore appears in calendar-based views.
+
+- Enable for schedule-centric household planning
+- Disable for low-signal chores you do not want in calendar surfaces
+
+### Labels (`chore_labels`)
+
+Labels support organization, grouping, and dashboard filtering.
+
+Use labels when they improve sorting or filtering. Keep label taxonomy simple and consistent.
+
+---
+
+## 6) Rotation and Overdue Strategies
+
+### Rotation modes
+
+#### Rotation Simple
+
+- Turn-holder only before overdue unlocks
+- Strict order advancement
+
+#### Rotation Smart
+
+- Turn-holder only before overdue unlocks
+- Fairness-weighted advancement
+
+Fairness selection uses completion history and recency so turns do not stay unbalanced.
+
+### Rotation lock states
+
+Kids can encounter these valid blocked states:
+
+- **Not My Turn (Rotation)**
+- **Missed (Locked)**
+
+### Allow Steal (rotation-only overdue strategy)
+
+**Allow Steal Until Approval Reset (Rotation Only)** changes claim behavior after due time.
+
+- Before due: only turn-holder claims
+- After due: other assigned Kids can claim (steal window)
+- If nobody completes before boundary: overdue policy resolves and turn advances
+
+> [!WARNING]
+> Allow Steal is valid only when all are true:
+>
+> - Completion criteria is `rotation_simple` or `rotation_smart`
+> - Approval reset type is once-per-day style
+> - Due date is set
+
+---
+
+## High-Value Patterns
+
+### Pattern A: Split-week independent household
+
+- Completion: independent
+- Per-kid applicable days
+- Optional per-kid due dates
+
+### Pattern B: Meal-based recurring chore
+
+- Frequency: Daily Multi
+- Times: morning/lunch/evening slots
+- Lower points per slot for balance
+
+### Pattern C: Fair sibling turn-taking
+
+- Completion: rotation simple or rotation smart
+- Due window lock enabled
+- Optional allow-steal for late-window flexibility
+
+### Pattern D: Low-noise, high-signal notifications
+
+- Configure `chore_notifications` for only overdue + due reminder + disapproval
+- Keep claim/approval notifications off for routine chores
+- Leave calendar visibility on only for chores that are schedule-critical
 
 ---
 
 ## Troubleshooting
 
-### Per-Kid Helper Not Appearing
+### Per-kid helper did not appear
 
-**Problem**: Helper form doesn't show after submitting chore.
+- Confirm completion criteria is independent
+- Confirm multiple Kids are assigned
 
-**Solution**: Check that chore is INDEPENDENT with 2+ kids assigned. Single-kid INDEPENDENT uses main form.
+### Daily Multi helper did not appear
 
----
+- Confirm frequency is Daily Multi
+- Confirm required schedule fields are set
 
-### Daily Multi Form Missing
+### Save blocked by compatibility error
 
-**Problem**: No form to enter times after selecting Daily Multi.
+- Read validation message and adjust the incompatible pair
+- Common source: Daily Multi + incompatible approval-reset selection
+- Common source: Allow Steal + non-rotation completion mode
 
-**Solution**: Due date is required. Go back and set a due date on main chore form.
+### Kid cannot claim
 
----
-
-### Kid Not Seeing Chore on Expected Day
-
-**Problem**: Kid says chore isn't showing up on their assigned day.
-
-**Solution**:
-
-1. Edit chore → Check per-kid helper
-2. Click `applicable_days_KidName` to expand
-3. Verify days selected (blank = all days)
-4. If blank, chore should show every day
-
----
-
-### Daily Multi Times Not Working
-
-**Problem**: Times entered but chore only shows once per day.
-
-**Solution**:
-
-- Check format: Must be pipe-separated `HH:MM|HH:MM|HH:MM`
-- Example: `07:00|12:00|18:00` (not commas or spaces)
-- Min 2 times, max 6 times
-
----
-
-### Per-Kid Changes Not Saving
-
-**Problem**: Made changes in per-kid helper but they didn't apply.
-
-**Solution**: Scroll to bottom and click Submit button. Changes only save when submitted.
-
----
-
-_Last updated: January 14, 2026 (v0.5.0)_
-
-This guide covers advanced chore features that enable sophisticated scheduling and per-kid customization. These features unlock capabilities like alternating weeks, rotating responsibilities, and multiple daily completions.
-
-**What You'll Learn**:
-
-- Per-kid applicable days for custom schedules per child
-- Daily multi-times for multiple completions at specific time slots
-- Hourly intervals for very frequent tasks
-- How to combine features for complex real-world scenarios
-
-**Prerequisites Check**:
-
-- ✅ You understand [completion modes](Configuration%3A-Chores.md#completion-modes) (INDEPENDENT, SHARED_ALL, SHARED_FIRST)
-- ✅ You know how [scheduling works](Configuration%3A-Chores.md#scheduling--recurrence) (frequency, applicable days)
-- ✅ You're comfortable with basic chore configuration
-
-**Important**: Most features in this guide **require INDEPENDENT completion mode** (per-kid applicable days, per-kid due dates) because they need individual tracking per kid. However, **daily multi-times works with all completion modes** - SHARED chores can have multiple time slots per day.
-
----
-
-**Questions?**
-
-- Check the [FAQ](FAQ) for common advanced feature questions
-- See [Tips & Tricks](Tips-&-Tricks%3A-Getting-Started) for creative scheduling ideas
+- Check state/lock reason on the chore status entity
+- Common lock reasons: waiting, not_my_turn, missed
+- Verify due window lock and rotation settings for that Chore

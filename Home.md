@@ -65,7 +65,7 @@ This documentation is organized to match how you'll use KidsChores.
 **For developers and advanced users**: Entity details and implementation behavior.
 
 - [Entities & States](Technical%3A-Entities-States) - Complete entity documentation
-- [Chores - Entity Reference](Technical%3A-Chores) - Entity mapping and state behavior
+- [Chores](Technical%3A-Chores) - Entity mapping and state behavior
 - [Badge Entities](Technical%3A-Badge-Entities) - Badge sensor details
 - [Configuration Detail](Technical%3A-Configuration) - Config/Options flow deep dive
 - [Notifications](Technical%3A-Notifications) - Notification internals and behavior
@@ -86,27 +86,5 @@ This documentation is organized to match how you'll use KidsChores.
 - 🏆 **[Create Badge System](Configuration%3A-Badges-Cumulative)** - Motivate with progression
 - 🔐 **[Advanced Access Control](Advanced%3A-Access-Control)** - Shared-device and kiosk-mode strategy
 - 🤖 **[Services Overview](Services%3A-Reference)** - Integrate with automations
-
----
-
-## Legacy Documentation (pre-v0.5.0)
-
-These pages are preserved for older versions and may be outdated for current releases:
-
-- [Old Installation & Setup](Installation-&-Setup)
-- [Legacy Access Control](Access-Control%3A-Overview-&-Best-Practices)
-- [Bonuses & Penalties](Bonuses-&-Penalties%3A-Overview-&-Examples)
-- [Challenges & Achievements](Challenges-&-Achievements%3A-Overview-&-Functionality)
-- [Old Dashboard Guide](Dashboard%3A-Auto-Populating-UI)
-- [FAQ](<Frequently-Asked-Questions-(FAQ)>)
-- [Legacy Troubleshooting](Troubleshooting%3A-KidsChores-Troubleshooting-Guide)
-
-> [!NOTE]
-> Legacy pages are kept for reference but may not reflect v0.5.0+ behavior.
-
----
-
-**Current Version**: v0.5.0
-**Last Updated**: January 2026
 
 **Ready to get started?** → [Installation and Setup](Getting-Started%3A-Installation)
