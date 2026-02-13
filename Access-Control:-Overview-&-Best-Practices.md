@@ -10,8 +10,8 @@ Permissions are based on **Home Assistant user roles and the integration setting
 
 - 🟢 **Claiming Chores & Requesting Rewards:**
   ✅ Allowed for **kids** if their **HA user is linked to them** in the integration settings.
-  ✅ Allowed for **HA Admins** and normal **Parent\* user accounts that are assigned to the kid.
-  ❌ **Blocked\*\* for users who are not associated with a kid.
+  ✅ Allowed for **HA Admins** and normal **Parent** user accounts that are assigned to the kid.
+  ❌ **Blocked** for users who are not associated with a kid.
 
 - 🔵 **Approving & Disapproving Chores & Rewards:**
   ✅ **Only parents and HA Admin can approve and disapprove chore completions and reward redemptions** (counts toward disapproval stats).
@@ -36,13 +36,13 @@ Permissions are based on **Home Assistant user roles and the integration setting
 🔍 **Issue:** A user logs in but cannot tap buttons to claim chores.
 ✅ **Solution:** In **Kids Settings**, associate their HA user with the correct kid.
 
-**2️⃣ Kids Need to Use a Shared Device (Kiosk Mode)**
+**2️⃣ Kids Need to Use a Shared Device (Shared Kid User)**
 🔍 **Issue:** Kids don’t have individual devices, and a shared user account is needed.
 ✅ **Solution:**
 
 - Create a **universal “kid” user** in HA and assign it to multiple kids.
 - This allows kids to **claim chores & request rewards** but **not approve actions**.
-- Caution - This is a workaround as it will allow kids to have access to their sibling's chore and reward claim buttons.
+- Caution: this workaround allows kids to access sibling chore and reward claim buttons.
 
 **3️⃣ Preventing Kids from Approving Tasks**
 🔍 **Concern:** A kid might approve their own or siblings’ chores.
@@ -56,8 +56,8 @@ Permissions are based on **Home Assistant user roles and the integration setting
 ✅ **Solution:**
 
 - Kids can tap the **disapprove button** on their own claimed item to undo it instantly.
-- This action **does not count** in the disapproval statistics (parent/admin disapprovals do count).
-- Great for preventing frustration over accidental button taps!
+- This action **does not count** in disapproval statistics (parent/admin disapprovals do count).
+- Great for preventing frustration over accidental button taps.
 
 ---
 
@@ -65,6 +65,6 @@ Permissions are based on **Home Assistant user roles and the integration setting
 
 ✔️ **Assign unique HA users** for each kid if possible.
 ✔️ **Parents** should login with their own non-admin user account that is set as a parent in the integration.
-✔️ **Use a shared kiosk user** for common family devices only if necessary.
+✔️ **Use a shared kid user** for common family devices only if necessary.
 
 By following these guidelines, you can ensure that **kids can interact with their chores**, while **only authorized users can approve completions and rewards**. 🚀😊

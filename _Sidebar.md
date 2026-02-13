@@ -30,6 +30,7 @@
 **📖 Advanced Topics**
 
 - [Dashboard Integration](Advanced%3A-Dashboard)
+- [Access Control](Advanced%3A-Access-Control)
 - [Badge Gamification](Advanced%3A-Badges-Overview)
 - [Badge Cumulative - Advanced](Advanced%3A-Badges-Cumulative)
 - [Badge Periodic - Advanced](Advanced%3A-Badges-Periodic)
