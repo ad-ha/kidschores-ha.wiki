@@ -9,7 +9,7 @@ Access the dashboard generator via **KidsChores Options → Manage Dashboard**.
 **What it creates:**
 
 - Individual tabs for each kid with their chores, rewards, and progress
-- Optional admin tab with parent management tools
+- Optional admin views based on selected admin layout
 - Pre-configured cards using custom frontend components
 
 ## Prerequisites
@@ -26,16 +26,20 @@ The integration will check for these cards before generation and warn if any are
 
 1. Navigate to **Settings → Devices & Services → KidsChores → Configure**
 2. Select **Manage Dashboard**
-3. Choose **Create / Update Dashboard**
-4. Configure options:
-   - **Dashboard Name**: Appears in sidebar (default: "Chores")
-   - **Dashboard Style**: Choose layout complexity
+3. Choose **Create Dashboard**
+4. Enter **Dashboard Name** (appears in sidebar, default: "Chores")
+5. Configure dashboard options:
+   - **Dashboard Style**: Choose layout complexity for kid views
      - **Full**: All features (chores, rewards, bonuses, achievements, challenges, badges)
      - **Minimal**: Essential features only (chores, rewards)
      - **Compact**: Dense layout with key features
    - **Kids**: Select which kids get individual tabs
-   - **Include Admin Tab**: Add parent management view
-5. Click **Submit**
+   - **Admin Layout**:
+     - **None**: No admin views
+     - **Shared**: One shared admin view (`admin`)
+     - **Per Kid**: One admin view per selected kid (`admin-<kid-slug>`)
+     - **Both**: Shared plus per-kid admin views
+6. Click **Submit**
 
 The dashboard will be created and appear in your Home Assistant sidebar.
 
@@ -61,7 +65,7 @@ The dashboard will be created and appear in your Home Assistant sidebar.
 
 ## Admin Dashboard
 
-The optional admin tab provides parent management tools:
+Admin views provide parent management tools:
 
 - Kid selector dropdown (switch between kids)
 - Pending approvals (chores, rewards)
@@ -76,17 +80,17 @@ The optional admin tab provides parent management tools:
 
 To update an existing dashboard:
 
-1. Select **Create / Update Dashboard**
-2. Use the same dashboard name
-3. Enable **Force Rebuild** to overwrite existing
+1. Select **Update Dashboard**
+2. Choose the existing dashboard from the selector
+3. Adjust sections (kid views, admin layout, access/sidebar, template version)
 4. Submit
 
-**Note**: Force rebuild will replace all customizations. Export your dashboard YAML first if you've made manual changes.
+**Note**: Update modifies the selected dashboard in place.
 
 ## Deleting Dashboards
 
 1. Select **Manage Dashboard**
-2. Choose **Delete Dashboards**
+2. Choose **Delete Dashboard**
 3. Select dashboard(s) to remove
 4. Submit
 
@@ -104,7 +108,13 @@ To update an existing dashboard:
 - Verify you have at least one kid selected
 - Check Home Assistant logs for dashboard creation errors
 
-**Admin tab not switching between kids:**
+**Per-kid admin views are missing:**
+
+- Confirm **Admin Layout** is set to **Per Kid** or **Both**
+- Confirm at least one kid is selected
+- Verify view paths include `admin-<kid-slug>` in the dashboard editor
+
+**Shared admin view not switching between kids:**
 
 - Verify `select.system_kidschores_dashboard_kid_selector` entity exists
 - Check entity is enabled in Settings → Devices & Services → KidsChores

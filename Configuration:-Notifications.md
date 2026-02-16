@@ -12,7 +12,7 @@ The integration sends **21 different notification types** across 4 categories:
 
 | Event                 | Trigger                          | Recipients    | Example Text (Kid/Parent)                                                | Actionable                                      | Auto-Clear                              |
 | --------------------- | -------------------------------- | ------------- | ------------------------------------------------------------------------ | ----------------------------------------------- | --------------------------------------- |
-| **Chore Claimed**     | Kid presses claim button         | Parents       | "Sarah: Chore Claimed" / "Claimed Make Bed for review. Worth 10 points"  | Yes - Approve/Disapprove/Remind                 | Yes - On approve/disapprove             |
+| **Chore Claimed**     | Kid presses claim button         | Parents       | "Sarah: Chore Claimed" / "Claimed Make Bed for review. Worth 10 points"  | Yes - Approve/Disapprove/Remind                 | Yes - On approve/disapprove/undo        |
 | **Chore Approved**    | Parent approves claimed chore    | Kid           | "🎉 Chore Approved!" / "Make Bed approved! You earned 10 points"         | No                                              | Yes - Clears parent claim notifications |
 | **Chore Disapproved** | Parent disapproves claimed chore | Kid           | "↩️ Chore Returned" / "Make Bed needs more work."                        | No                                              | Yes - Clears parent claim notifications |
 | **Chore Overdue**     | Chore past due date              | Kid + Parents | Kid: "⏰ Chore Overdue" / Parent: "Sarah: Chore Overdue"                 | Kids: Claim Now / Parents: Complete/Skip/Remind | Yes - On claimed/approved               |
@@ -58,7 +58,7 @@ This allows you to silence "Chore Now Due" for routine chores while keeping "Cho
 
 | Event                  | Trigger                           | Recipients | Example Text (Kid/Parent)                                                    | Actionable                      | Auto-Clear                              |
 | ---------------------- | --------------------------------- | ---------- | ---------------------------------------------------------------------------- | ------------------------------- | --------------------------------------- |
-| **Reward Claimed**     | Kid spends points on reward       | Parents    | "Sarah: Reward Claimed" / "Claimed Ice Cream Trip for approval. Cost: 50..." | Yes - Approve/Disapprove/Remind | On any approve/disapprove               |
+| **Reward Claimed**     | Kid spends points on reward       | Parents    | "Sarah: Reward Claimed" / "Claimed Ice Cream Trip for approval. Cost: 50..." | Yes - Approve/Disapprove/Remind | On any approve/disapprove/undo          |
 | **Reward Approved**    | Parent approves reward redemption | Kid        | "🎉 Reward Approved!" / "Ice Cream Trip approved!"                           | No                              | Yes - Clears parent claim notifications |
 | **Reward Disapproved** | Parent disapproves reward claim   | Kid        | "💭 Reward Request Returned" / "Ice Cream Trip wasn't approved this time."   | No                              | Yes - Clears parent claim notifications |
 
