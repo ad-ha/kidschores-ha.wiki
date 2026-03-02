@@ -74,12 +74,12 @@ The dashboard helper pre-processes data for efficient template rendering:
 
 ### Repository
 
-**Dashboard Repository**: [kidschores-ha-dashboard](https%3A//github.com/ccpk1/kidschores-ha-dashboard)
+**Dashboard Repository**: [kidschores-ha-dashboard](https://github.com/ccpk1/kidschores-ha-dashboard)
 
 ### Quick Install
 
 1. **Download Dashboard YAML**:
-   - Visit the [dashboard repository](https%3A//github.com/ccpk1/kidschores-ha-dashboard)
+   - Visit the [dashboard repository](https://github.com/ccpk1/kidschores-ha-dashboard)
    - Download `kc_dashboard_all.yaml`
 
 2. **Create Dashboard in Home Assistant**:
